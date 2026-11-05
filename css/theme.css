@@ -9,63 +9,42 @@
 } */
 
 :root {
+  /* 1rem=16px */
+  /* font */
+  --font-primary: "Cinzel";
+  --font-primary-fallback: "serif";
+  --font-secondary: "EB_Garamond";
+  --font-secondary: "serif";
+  --font-code: "Jetbrains Mono";
+  --font-code-fallback: "consola";
+
   /* color */
-  /* --color-gold-100: #f0e6cc;
-  --color-gold-300: #d4af6a;
-  --color-gold-500: #a88c4a;
-  --color-gold-700: #8a7548;
-  --color-gold-900: #5c4f30;
-
-  --bg-color-base: #0a0805;
-  --bg-color-surface: #0e0b06;
-  --bg-color-raised: #161109;
-  --bg-color-overlay: #1c1530;
-
-  --text-color-primary: var(--color-gold-100);
-  --text-color-body: #e8dcc0;
-  --text-color-muted: #b8a878;
-  --text-color-dim: var(--color-gold-700);
-
-  --border-color-strong: #d4af6a;
-  --border-color-default: rgba(168, 140, 74, 0.25);
-  --border-color-subtle: rgba(168, 140, 74, 0.12); */
   --color-night: #070b1f;
   --color-surface: #10173a;
   --color-royal: #1e2a6e;
   --color-starlight: #f7f1de;
+  --color-mist: #afb8dc;
   --color-crown-gold: linear-gradient(#fff3c4, #f0cf6e 38%, #c99a3b);
+  --color-gold: #e2b84a;
+  --color-pale-gold: #f5e3a8;
+  --color-antique-gold: #9c7424;
+  --color-sky: #8fd3ff;
+  --color-white: #ffffff;
+  --color-black: #000000;
 
-  /* font */
-  /* --font-primary: "Cinzel";
-  --font-secondary: "EB_Garamond"; */
+  /* button */
+  --btn-angle: 25deg;
+  --btn-angle-revert: -25deg;
+  --btn-focus-outline-size: 0.125rem;
+  --btn-focus-outline-offset: 0.25rem;
+  --btn-focus-shadow-size: 0.5rem;
 
   /* text size */
-  /* --text-xs: 0.75rem;
-  --text-sm: 0.875rem;
-  --text-bae: 1rem;
-  --text-md: 1.125rem;
-  --text-lg: 1.25rem;
-  --text-xl: 1.5rem;
-  --text-2xl: 2rem;
-  --text-3xl: 2.875rem; */
 
   /* line height */
-  /* --leading-tight: 1.2;
-  --leading-snug: 1.4;
-  --leading-normal: 1.6;
-  --leading-loose: 1.8; */
 
   /* gap */
-  /* --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
-  --space-12: 3rem;
-  --space-16: 4rem; */
+  --gap-s: 0.5rem;
+  --gap-m: 1rem;
+  --gap-l: 1.5rem;
 }
-
-/* theming override use below structure */
-/* :root.light {
-} */

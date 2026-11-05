@@ -1,250 +1,84 @@
-*,
-*::before,
-*::after {
-  /* box-sizing: content-box;
-  margin: 0;
-  padding: 0;
-  line-height: 1.5; */
-}
-
 html {
-  /* font-size: var(--text-base);
-  line-height: var(--leading-normal); */
-
   /* prevent iOS Safari auto inflating text size */
   -webkit-text-size-adjust: 100%;
 }
 
 body {
-  /* font-family: var(--font-primary), serif;
+  /* font-family: var(--font-primary), serif; */
 
-  color: var(--text-color-body);
-  background-color: var(--bg-color-base);
-  min-height: 100vh; */
-
+  color: var(--color-white);
   background-color: var(--color-night);
+  min-height: 100vh;
 }
 
-a:hover,
-a:focus,
-a:active,
-a:link,
-a:visited {
-  /* color: var(--text-color-dim);
-  text-decoration-line: none; */
-}
-
-h1 {
-  /* font-size: var(--text-3xl); */
-}
-
-h2 {
-  /* font-size: var(--text-2xl); */
-}
-
-h3 {
-  /* font-size: var(--text-xl); */
-}
-
-h4 {
-  /* font-size: var(--text-lg); */
-}
-
-h5 {
-  /* font-size: var(--text-md); */
-}
-
-button {
-  /* all: unset;
-  cursor: pointer;
-  display: inline-block;
-  box-sizing: border-box; */
-
-  /* outline: 4px solid var(--color-starlight); */
-  /* outline-offset: 4px; */
-  /* outline-color: var(--color-starlight); */
-
-  /* border: 2px solid var(--color-starlight); */
-
-  /* outline: thick double #32a1ce; */
-
-  /* display: inline-block; */
-  /* padding: 10px 30px; */
-  /* cursor: pointer; */
-  /* color: #0e0e0e; */
-  /* background: var(--color-crown-gold); */
-
-  /* clip-path: polygon(10% 0%, 100% 0%, 90% 100%, 0% 100%);
-  background-color: white; */
-}
-
-button > span {
-  /* clip-path: polygon(10% 0%, 100% 0%, 90% 100%, 0% 100%);
-  background: var(--color-crown-gold);
-  padding: 0.5rem 1rem;
-  margin: 0.5rem; */
-  /* font-variant: ; */
-  /* text-transform: uppercase; */
-}
-
-button {
-  /* Reusable shape based on a ~15-deg parallelogram */
-  --path: polygon(15% 0%, 100% 0%, 85% 100%, 0% 100%);
-
-  /* Sizing controls */
-  --border-width: 2px;
-  --gap-width: 4px;
-
-  /* Base setup to override default button styling */
-  position: relative;
-  display: inline-flex;
-  border: none;
-  background-color: transparent; /* No outer outline by default */
-  cursor: pointer;
-  padding: calc(
-    var(--border-width) + var(--gap-width)
-  ); /* Padding controls natural spacing */
-  clip-path: var(--path);
-  outline: none; /* Hide default outline */
-  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-button span {
-  display: block;
-  clip-path: var(--path);
-
-  /* Text and styling from original design */
-  font-family: "Times New Roman", Georgia, serif;
-  font-weight: 700;
-  text-transform: uppercase;
-  font-size: 1.15rem;
-  letter-spacing: 0.08em;
-  padding: 12px 32px;
-
-  /* Default Primary: Amber-Gold Gradient with Dark Navy Text */
-  background: linear-gradient(180deg, #f5cc5c 0%, #b8852c 100%);
-  color: #040814;
-
-  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-/* ========================================================
-   HOVER STATE
-   ======================================================== */
-button:hover span {
-  /* Fills into starlight (creamy white) */
-  background: #fbf6e7;
-  color: #040814;
-}
-
-/* ========================================================
-   FOCUS STATE: Outer White Ring + Dark Halo (Gap)
-   ======================================================== */
-button:focus-visible {
-  /*
-    On focus, the outer <button> background is set to the gap color (black / dark navy).
-    A drop-shadow filter creates the sharp outer "white ring" that aligns with the clip-path.
-    It is then paired with a soft glow to reproduce the 'night halo'.
-  */
-  background-color: #040814; /* Color of the gap */
-
-  /* Outer White Ring + Faint Blue Glow ("night halo") */
-  filter: drop-shadow(2px 0 0 #ffffff) drop-shadow(-2px 0 0 #ffffff)
-    drop-shadow(0 2px 0 #ffffff) drop-shadow(0 -2px 0 #ffffff)
-    drop-shadow(0 0 8px rgba(255, 255, 255, 0.4)); /* Faint Outer night halo */
-}
-
-/* Maintain base gold gradient inside focus border */
-button:focus-visible span {
-  background: linear-gradient(180deg, #f5cc5c 0%, #b8852c 100%);
-  color: #040814;
-}
-
-/* ========================================================
-   GHOST / SECONDARY VARIANT
-   ======================================================== */
-/* If you need to make this button a ghost variant, toggle with secondary attributes */
-button[disabled],
-button:only-of-type {
-  /* Use attributes or tag structures to isolate if classes are banned */
-}
-
-/* Or a dedicated CSS block for secondary variants if applied to ghost elements: */
-/* Example:
-button.ghost {
-  padding: 2px;
-  background-color: #f5cc5c; / Gold border /
-}
-button.ghost span {
-  background: transparent;
-  color: #f5cc5c;
-}
-*/
-
-/* use below as sample to re-create button */
-/* the trick as to use transform instead */
-/* Shape: slanted box, upright label */
+button,
 .btn {
+  all: unset;
+
+  box-sizing: border-box;
   display: inline-flex;
   align-items: center;
 
-  min-height: 52px;
+  cursor: pointer;
 
-  padding: 0 28px;
-  box-sizing: border-box;
-
-  font-family: Cinzel, serif;
-  font-weight: 900;
-  font-size: 17px;
-
-  letter-spacing: 0.1em;
   text-transform: uppercase;
-  text-decoration: none;
+  font-weight: 700;
 
-  transform: skewX(-12deg);
+  transform: skewX(var(--btn-angle-revert));
 }
 
+button > span,
 .btn > span {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
-  transform: skewX(12deg);
+  padding: 0.4rem 0.8rem;
+
+  transform: skewX(var(--btn-angle));
 }
 
-/* Default */
 .btn-primary {
-  /* background: var(--crown-gold); */
   background: var(--color-crown-gold);
   color: var(--color-night);
-
-  /* the light border make it look bad in my opinion. so I remove for now */
-  /* border: 1px solid #fff3c4; */
 }
 
-/* Hover */
-.btn-primary:hover {
-  /* background: var(--starlight); */
+.btn-secondary {
+  background: var(--color-night);
+  color: var(--color-pale-gold);
+  border: 2px solid var(--color-gold);
+}
+
+button:hover,
+.btn:hover,
+button.is-hovered,
+.btn.is-hovered {
   background: var(--color-starlight);
-  color: var(--night);
+  color: var(--color-night);
 }
 
-/* Keyboard focus: white ring + dark halo */
-.btn:focus-visible {
-  outline: 3px solid #ffffff;
-  outline-offset: 4px;
-  box-shadow: 0 0 0 7px var(--night);
+button:focus-visible,
+.btn:focus-visible,
+button.is-focused,
+.btn.is-focused {
+  outline: var(--btn-focus-outline-size) solid var(--color-white);
+  outline-offset: var(--btn-focus-outline-offset);
+  box-shadow: 0 0 0 var(--btn-focus-shadow-size) var(--color-night);
 }
 
 /* Smooth hover, only if the user allows motion */
-@media (prefers-reduced-motion: no-preference) {
+/* @media (prefers-reduced-motion: no-preference) {
   .btn {
     transition: background-color 0.15s, color 0.15s;
   }
-}
+} */
 
 /* Windows High Contrast: keep a visible border */
 @media (forced-colors: active) {
   .btn-primary {
     border: 2px solid ButtonText;
+  }
+
+  * {
+    -webkit-text-fill-color: currentColor;
+    background: none;
   }
 }
