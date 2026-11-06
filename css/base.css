@@ -8,6 +8,25 @@ body {
 
   color: var(--color-white);
   background-color: var(--color-night);
+  /* background-image: several radial-gradiant() dots; */
+  /* background-image: radial-gradient(2px 2px at 58% 28%, #f5e3a8, transparent); */
+  /* NOTE: I don't get how the background image work
+    - background image can have multiple radial gradient
+    - the whole background image is to draw in 1 tile
+    - then we set background-size to make it repeat it self
+  */
+  background-image: radial-gradient(
+      1.6px 1.6px at 12% 18%,
+      var(--color-pale-gold),
+      transparent
+    ),
+    radial-gradient(1.2px 1.2px at 32% 72%, var(--color-white), transparent),
+    radial-gradient(2px 2px at 58% 28%, var(--color-pale-gold), transparent),
+    radial-gradient(1.2px 1.2px at 76% 62%, var(--color-white), transparent),
+    radial-gradient(1.6px 1.6px at 90% 14%, var(--color-sky), transparent),
+    radial-gradient(1.2px 1.2px at 44% 46%, var(--color-white), transparent);
+  background-size: 420px 420px;
+  /* background-size: 420px 420px, 530px 530px; */
   min-height: 100vh;
 }
 
@@ -36,7 +55,8 @@ button > span,
   transform: skewX(var(--btn-angle));
 }
 
-.btn-primary {
+.btn-primary,
+.nav-item.is-current {
   background: var(--color-crown-gold);
   color: var(--color-night);
 }
@@ -64,16 +84,56 @@ button.is-focused,
   box-shadow: 0 0 0 var(--btn-focus-shadow-size) var(--color-night);
 }
 
-/* Smooth hover, only if the user allows motion */
-/* @media (prefers-reduced-motion: no-preference) {
-  .btn {
-    transition: background-color 0.15s, color 0.15s;
-  }
-} */
+a {
+  color: var(--color-sky);
+}
+
+a:hover {
+  color: var(--color-pale-gold);
+}
+
+a:focus-visible {
+  outline: var(--btn-focus-outline-size) solid var(--color-white);
+  outline-offset: var(--btn-focus-outline-offset);
+}
+
+a:visited {
+  color: var(--color-sky);
+}
+
+.nav-item {
+  background: var(--color-night);
+  color: var(--color-pale-gold);
+  border: 2px solid var(--color-gold);
+}
+
+.nav-item:hover,
+.nav-item.is-hovered {
+  /*  */
+}
+
+.nav-item:focus-visible,
+.nav-item.is-focused {
+  /*  */
+}
+
+.nav-item.is-current {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  gap: var(--gap-s);
+}
+
+.nav-item.is-current:before {
+  /* TODO: replace with correct one latter using icomoon */
+  content: "*";
+}
 
 /* Windows High Contrast: keep a visible border */
 @media (forced-colors: active) {
-  .btn-primary {
+  .btn-primary,
+  .btn-secondary {
     border: 2px solid ButtonText;
   }
 
