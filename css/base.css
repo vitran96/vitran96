@@ -8,8 +8,6 @@ body {
 
   color: var(--color-white);
   background-color: var(--color-night);
-  /* background-image: several radial-gradiant() dots; */
-  /* background-image: radial-gradient(2px 2px at 58% 28%, #f5e3a8, transparent); */
   /* NOTE: I don't get how the background image work
     - background image can have multiple radial gradient
     - the whole background image is to draw in 1 tile
@@ -28,6 +26,69 @@ body {
   background-size: 420px 420px;
   /* background-size: 420px 420px, 530px 530px; */
   min-height: 100vh;
+}
+
+.bg-night {
+  background-color: var(--color-night);
+}
+
+.bg-surface {
+  background-color: var(--color-surface);
+}
+
+.bg-royal {
+  background-color: var(--color-royal);
+}
+
+.bg-mist {
+  background-color: var(--color-mist);
+}
+
+.bg-crown-gold {
+  background-image: var(--color-crown-gold);
+}
+
+.bg-gold {
+  background-color: var(--color-gold);
+}
+
+.bg-pale-gold {
+  background-color: var(--color-pale-gold);
+}
+
+.bg-antique-gold {
+  background-color: var(--color-antique-gold);
+}
+
+.bg-sky {
+  background-color: var(--color-sky);
+}
+
+.bg-white {
+  background-color: var(--color-white);
+}
+
+.bg-black {
+  background-color: var(--color-black);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  text-transform: uppercase;
+}
+
+h1 {
+  color: var(--color-pale-gold);
+}
+
+h2,
+h3,
+h4,
+h5 {
+  color: var(--color-gold);
 }
 
 button,
@@ -128,6 +189,67 @@ a:visited {
 .nav-item.is-current:before {
   /* TODO: replace with correct one latter using icomoon */
   content: "*";
+}
+
+.card-content {
+  border: 1px solid var(--color-antique-gold);
+  background-color: var(--color-royal);
+  display: inline-flex;
+  flex-direction: column;
+  padding: 1rem;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.card {
+  display: inline-flex;
+  flex-direction: column;
+  padding: 0.3rem;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.card-frame {
+  position: relative;
+  border: 1.5px solid var(--color-gold);
+}
+
+.card-frame::before,
+.card-frame::after {
+  content: "";
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  background-color: var(--color-gold);
+  clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+}
+
+/* Top-left */
+.card-frame::before {
+  /* -1px shifts it from the inner padding edge to the center of the 2px border */
+  top: -1px;
+  left: -1px;
+  transform: translate(-50%, -50%);
+}
+
+/* Bottom-right */
+.card-frame::after {
+  /* Resets any inherited top value */
+  top: auto;
+  left: auto;
+  bottom: -1px;
+  right: -1px;
+  transform: translate(50%, 50%);
+}
+
+.card-content > .card-header {
+  text-transform: uppercase;
+  color: var(--color-starlight);
+}
+
+.card-header,
+.card-body {
+  margin: 0;
 }
 
 /* Windows High Contrast: keep a visible border */

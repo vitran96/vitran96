@@ -19,6 +19,14 @@
 
     <!-- JS -->
     <script type="module" src="/js/main.js" defer></script>
+
+    <style>
+        .display-color {
+            border: 1px solid var(--color-antique-gold);
+            height: 70px;
+            width: 150px;
+        }
+    </style>
 </head>
 
 <body>
@@ -29,52 +37,297 @@
 
     <hr>
 
-    <section style="display: flex; flex-direction: column;">
-        <h1>
-            Button
-        </h1>
-        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
-            <div style="display: flex; gap: 1rem; flex-direction: row;">
-                <button class="btn-primary">
-                    <span>default</span>
-                </button>
-                <button class="btn-primary is-hovered">
-                    <span>hover</span>
-                </button>
-                <button class="btn-primary is-focused">
-                    <span>focus</span>
-                </button>
+    <main>
+        <section style="display: flex; flex-direction: column;">
+            <h1>
+                Color Palette
+            </h1>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; gap: 1.5rem; flex-direction: row;">
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: small;">
+                        <div class="display-color bg-night"></div>
+                        <span>Night</span>
+                        <div style="display: flex; gap: 0.2rem; flex-direction: row;">
+                            <span>#070B1F</span>
+                            <span>·</span>
+                            <span>page ground</span>
+                        </div>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: small;">
+                        <div class="display-color bg-surface"></div>
+                        <span>Surface</span>
+                        <div style="display: flex; gap: 0.2rem; flex-direction: row;">
+                            <span>#10173a</span>
+                            <span>·</span>
+                            <span>card, inputs</span>
+                        </div>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: small;">
+                        <div class="display-color bg-royal"></div>
+                        <span>Royal</span>
+                        <div style="display: flex; gap: 0.2rem; flex-direction: row;">
+                            <span>#1e2a6e</span>
+                            <span>·</span>
+                            <span>slashes, panels</span>
+                        </div>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: small;">
+                        <div class="display-color bg-starlight"></div>
+                        <span>Starlight</span>
+                        <div style="display: flex; gap: 0.2rem; flex-direction: row;">
+                            <span>#f7f1de</span>
+                            <span>·</span>
+                            <span>body text</span>
+                        </div>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: small;">
+                        <div class="display-color bg-mist"></div>
+                        <span>Mist</span>
+                        <div style="display: flex; gap: 0.2rem; flex-direction: row;">
+                            <span>#afb8dc</span>
+                            <span>·</span>
+                            <span>secondary text</span>
+                        </div>
+                    </div>
+                </div>
+                <div style="display: flex; gap: 1.5rem; flex-direction: row;">
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: small;">
+                        <div class="display-color bg-crown-gold"></div>
+                        <span>Crown gold (gradient)</span>
+                        <div style="display: flex; gap: 0.2rem; flex-direction: row;">
+                            <span>#fff3c4, #f0cf6e, #c99a3b</span>
+                        </div>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: small;">
+                        <div class="display-color bg-gold"></div>
+                        <span>Gold</span>
+                        <div style="display: flex; gap: 0.2rem; flex-direction: row;">
+                            <span>#e2b84a</span>
+                            <span>·</span>
+                            <span>actions, label</span>
+                        </div>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: small;">
+                        <div class="display-color bg-pale-gold"></div>
+                        <span>Pale gold</span>
+                        <div style="display: flex; gap: 0.2rem; flex-direction: row;">
+                            <span>#f5e3a8</span>
+                            <span>·</span>
+                            <span>subheads, hove</span>
+                        </div>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: small;">
+                        <div class="display-color bg-antique-gold"></div>
+                        <span>Antique gold</span>
+                        <div style="display: flex; gap: 0.2rem; flex-direction: row;">
+                            <span>#9c7424</span>
+                            <span>·</span>
+                            <span>borders, rules</span>
+                        </div>
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: small;">
+                        <div class="display-color bg-sky"></div>
+                        <span>Sky</span>
+                        <div style="display: flex; gap: 0.2rem; flex-direction: row;">
+                            <span>#8fd3ff</span>
+                            <span>·</span>
+                            <span>links (always underlined)</span>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div style="display: flex; gap: 1rem; flex-direction: row;">
-                <button class="btn-secondary">
-                    <span>secondary</span>
-                </button>
+        </section>
+        <hr>
 
-                <button class="btn-secondary is-hovered">
-                    <span>secondary hover</span>
-                </button>
+        <section style="display: flex; flex-direction: column;">
+            <h1>
+                Typography
+            </h1>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
 
-                <button class="btn-secondary is-focused">
-                    <span>secondary focus</span>
-                </button>
+                </div>
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+                </div>
             </div>
-        </div>
-    </section>
-    <hr>
+        </section>
+        <hr>
 
-    <section style="display: flex; flex-direction: column;">
-        <h1>
-            Card
-        </h1>
-        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
-            <div style="display: flex; gap: 1rem; flex-direction: row;">
+        <section style="display: flex; flex-direction: column;">
+            <h1>
+                Gap
+            </h1>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
 
+                </div>
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+                </div>
             </div>
-            <div style="display: flex; gap: 1rem; flex-direction: row;">
+        </section>
+        <hr>
+
+        <section style="display: flex; flex-direction: column;">
+            <h1>
+                Button
+            </h1>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+                    <button class="btn-primary">
+                        <span>default</span>
+                    </button>
+                    <button class="btn-primary is-hovered">
+                        <span>hover</span>
+                    </button>
+                    <button class="btn-primary is-focused">
+                        <span>focus</span>
+                    </button>
+                </div>
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+                    <button class="btn-secondary">
+                        <span>secondary</span>
+                    </button>
+
+                    <button class="btn-secondary is-hovered">
+                        <span>secondary hover</span>
+                    </button>
+
+                    <button class="btn-secondary is-focused">
+                        <span>secondary focus</span>
+                    </button>
+                </div>
             </div>
-        </div>
-    </section>
-    <hr>
+        </section>
+        <hr>
+
+        <section style="display: flex; flex-direction: column;">
+            <h1>
+                Nav button
+            </h1>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+
+                </div>
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+                </div>
+            </div>
+        </section>
+        <hr>
+
+        <section style="display: flex; flex-direction: column;">
+            <h1>
+                Tag
+            </h1>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+
+                </div>
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+                </div>
+            </div>
+        </section>
+        <hr>
+
+        <section style="display: flex; flex-direction: column;">
+            <h1>
+                Hyperlink
+            </h1>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+
+                </div>
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+                </div>
+            </div>
+        </section>
+        <hr>
+
+        <section style="display: flex; flex-direction: column;">
+            <h1>
+                Card
+            </h1>
+
+            <h2>No frame card</h2>
+            <article class="card">
+                <div class="card-content">
+                    <h3 class="card-header">No frame card header</h3>
+                    <section class="card-body">
+                        <p>No frame card body</p>
+                    </section>
+                </div>
+            </article>
+
+            <h2>Framed card</h2>
+            <article class="card card-frame">
+                <div class="card-content">
+                    <h3 class="card-header">No frame card header</h3>
+                    <section class="card-body">
+                        <p>No frame card body</p>
+                    </section>
+                </div>
+            </article>
+
+            <h2>Focus on light card</h2>
+        </section>
+        <hr>
+
+        <section style="display: flex; flex-direction: column;">
+            <h1>
+                Title
+            </h1>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+
+                </div>
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+                </div>
+            </div>
+        </section>
+        <hr>
+
+        <section style="display: flex; flex-direction: column;">
+            <h1>
+                Color-blind rules
+            </h1>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+
+                </div>
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+                </div>
+            </div>
+        </section>
+        <hr>
+
+        <section style="display: flex; flex-direction: column;">
+            <h1>
+                Keyboard map
+            </h1>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+
+                </div>
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+                </div>
+            </div>
+        </section>
+        <hr>
+
+        <section style="display: flex; flex-direction: column;">
+            <h1>
+                Responsive - Mobile 1st
+            </h1>
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+
+                </div>
+                <div style="display: flex; gap: 1rem; flex-direction: row;">
+                </div>
+            </div>
+        </section>
+        <hr>
+    </main>
+
 
     <footer>
         <p>Copyright (c) 2026 Tran Uy Trieu Vi </p>
