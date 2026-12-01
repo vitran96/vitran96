@@ -201,6 +201,33 @@ a:visited {
   max-width: 100%;
 }
 
+/* When focus on element inside a card */
+.card:focus-within > .card-content,
+.card-focus > .card-content {
+  background-color: var(--color-starlight);
+  color: var(--color-black) !important;
+}
+
+.card:focus-within .card-header,
+.card-focus .card-header {
+  color: var(--color-black) !important;
+}
+
+.card:focus-within a,
+.card-focus a {
+  color: var(--color-black);
+}
+
+.card:focus-within a:focus-visible,
+.card-focus a:focus-visible {
+  outline-color: var(--color-black);
+}
+
+.a-focus {
+  outline: 2px solid var(--color-black);
+  outline-offset: 4px;
+}
+
 .card {
   display: inline-flex;
   flex-direction: column;
