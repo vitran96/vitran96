@@ -365,12 +365,40 @@ a:visited {
   transform: rotate(-5deg);
 }
 
-.rt-6 {
+/* .rt-6 {
   display: inline-flex;
-  /* text-transform: uppercase; */
   background-color: var(--color-white);
   color: var(--color-black);
-  /* border: 2px solid var(--color-antique-gold); */
   padding: 0.5rem;
   transform: rotate(5deg);
+} */
+
+.banner-background {
+  isolation: isolate;
+  z-index: -1;
+}
+
+.banner-big {
+  position: absolute;
+  width: 100%;
+  height: 10vh;
+  transform: skewY(-3deg);
+}
+
+.banner {
+  --star-color: var(--color-mist);
+  --tile: 10px;
+  --star: 1px;
+
+  background-color: var(--color-royal);
+  background-repeat: repeat;
+  background-size: var(--tile) var(--tile);
+  /* Shifts the pattern inward so stars don't hug the top/left border */
+  background-position: calc((var(--tile) - var(--star)) / 2)
+    calc((var(--tile) - var(--star)) / 2);
+  background-image: radial-gradient(
+    circle at calc(var(--star) / 2) calc(var(--star) / 2),
+    var(--star-color) calc(var(--star) / 2),
+    transparent calc(var(--star) / 2 + 0.5px)
+  );
 }
