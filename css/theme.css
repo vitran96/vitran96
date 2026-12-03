@@ -47,4 +47,10 @@
   --gap-s: 0.5rem;
   --gap-m: 1rem;
   --gap-l: 1.5rem;
+
+  /* banner */
+  --star-color: var(--color-mist);
+  --star-tile: 10px;
+  --star-size: 1px;
+  --star-big-banner-angle: -6deg;
 }
