@@ -311,57 +311,46 @@ a:visited {
   font-size: 3rem;
 }
 
-.rt-1 {
+.rt-1,
+.rt-2,
+.rt-3,
+.rt-4,
+.rt-5 {
   display: inline-flex;
-  /* text-transform: uppercase; */
+  padding: 0.5rem;
+}
+
+.rt-1 {
   background-color: var(--color-white);
   color: var(--color-black);
-  /* border: 2px solid var(--color-antique-gold); */
-  padding: 0.5rem;
-  transform: rotate(-5deg);
 }
 
 .rt-2 {
-  display: inline-flex;
-  /* text-transform: uppercase; */
-  /* background-color: var(--color-white); */
   background-image: var(--color-crown-gold);
-  /* border: 2px solid var(--color-antique-gold); */
   color: var(--color-black);
-  padding: 0.5rem;
-  transform: rotate(5deg);
 }
 
 .rt-3 {
-  display: inline-flex;
-  /* text-transform: uppercase; */
   background-color: var(--color-black);
-  /* background-image: var(--color-crown-gold); */
   border: 2px solid var(--color-pale-gold);
   color: var(--color-pale-gold);
-  padding: 0.5rem;
-  transform: rotate(-5deg);
 }
 
 .rt-4 {
-  display: inline-flex;
-  /* text-transform: uppercase; */
   background-color: var(--color-royal);
-  /* background-image: var(--color-crown-gold); */
-  /* border: 2px solid var(--color-pale-gold); */
   color: var(--color-starlight);
-  padding: 0.5rem;
-  transform: rotate(5deg);
 }
 
 .rt-5 {
-  display: inline-flex;
-  /* text-transform: uppercase; */
   background-color: var(--color-starlight);
-  /* background-image: var(--color-crown-gold); */
-  /* border: 2px solid var(--color-pale-gold); */
   color: var(--color-royal);
-  padding: 0.5rem;
+}
+
+.rt-l {
+  transform: rotate(5deg);
+}
+
+.rt-r {
   transform: rotate(-5deg);
 }
 
