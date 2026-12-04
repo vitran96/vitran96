@@ -354,45 +354,59 @@ a:visited {
   transform: rotate(-5deg);
 }
 
-.banner-background {
-  isolation: isolate;
-  z-index: -1;
-}
-
-.banner-big {
-  position: absolute;
-  width: 100%;
-  height: 10vh;
-  /* transform: skewY(-3deg); */
-  /* rotate: calc(-3deg); */
-}
-
-.banner {
-  /* --angle: -6deg; */
+.starfield {
   position: relative;
-  /* clips the stars to the slanted band */
+  isolation: isolate; /* keeps ::before behind this box's content only */
   overflow: hidden;
-  /* left and right edges stay vertical */
-  transform: skewY(var(--star-big-banner-angle));
-  background-color: var(--color-royal);
+  background-color: var(--starfield-ground);
 }
 
-.banner::before {
+.starfield::before {
   content: "";
   position: absolute;
-  /* oversized so rotated corners never show */
-  inset: -50%;
-  transform: skewY(calc(var(--star-big-banner-angle) * -1))
-    rotate(var(--star-big-banner-angle));
-
-  background-color: var(--color-royal);
-  background-size: var(--star-tile) var(--star-tile);
-  background-position: calc((var(--star-tile) - var(--star-size)) / 2)
-    calc((var(--star-tile) - var(--star-size)) / 2);
-  background-image: radial-gradient(
-    circle at calc(var(--star-size) / 2) calc(var(--star-size) / 2),
-    var(--star-color) calc(var(--star-size) / 2),
-    transparent calc(var(--star-size) / 2 + 0.5px)
-  );
+  inset: -50%; /* oversized so rotated corners never show */
+  z-index: -1;
   pointer-events: none;
+  transform: skewY(calc(var(--starfield-skew) * -1))
+    rotate(var(--starfield-angle));
+  background-size: var(--starfield-tile-size) var(--starfield-tile-size);
+  background-position: calc(
+      (var(--starfield-tile-size) - var(--starfield-star-size)) / 2
+    )
+    calc((var(--starfield-tile-size) - var(--starfield-star-size)) / 2);
+  background-image: radial-gradient(
+    circle at calc(var(--starfield-star-size) / 2)
+      calc(var(--starfield-star-size) / 2),
+    var(--starfield-color) calc(var(--starfield-star-size) / 2),
+    transparent calc(var(--starfield-star-size) / 2 + 0.5px)
+  );
+}
+
+/* Variant 1: slanted band (hero). The whole box is skewed; the grid turns with it. */
+.starfield--band {
+  --starfield-skew: -6deg;
+  --starfield-angle: -6deg;
+  transform: skewY(var(--starfield-skew));
+}
+/* Wrap band content in this to keep text and buttons level */
+.starfield--band > .starfield__content {
+  transform: skewY(calc(var(--starfield-skew) * -1));
+}
+
+/* Variant 2: card media with a slanted bottom edge. The box stays straight;
+   clip-path cuts the edge (decorative, never on a focusable element). */
+.starfield--cut-down {
+  clip-path: polygon(0 0, 100% 0, 100% 78%, 0 100%);
+}
+.starfield--cut-up {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 78%);
+}
+
+@media print {
+  .starfield {
+    background: none;
+  }
+  .starfield::before {
+    display: none;
+  }
 }

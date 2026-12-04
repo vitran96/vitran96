@@ -48,9 +48,11 @@
   --gap-m: 1rem;
   --gap-l: 1.5rem;
 
-  /* banner */
-  --star-color: var(--color-mist);
-  --star-tile: 10px;
-  --star-size: 1px;
-  --star-big-banner-angle: -6deg;
+  /* startfield banner */
+  --starfield-ground: var(--color-royal);
+  --starfield-color: var(--color-mist);
+  --starfield-tile-size: 10px; /* spacing between stars */
+  --starfield-star-size: 1px; /* star diameter */
+  --starfield-skew: 0deg; /* the box's own skewY, so the grid can undo it */
+  --starfield-angle: 0deg; /* rotation of the star grid */
 }
