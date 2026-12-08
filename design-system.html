@@ -318,13 +318,25 @@
             </section>
 
             <h2>Starfield Banner</h2>
-            <div>
-                <div class="starfield starfield--band" style="width: 100%; height: 10vh;">
-                    <div class="starfield__content">
+            <div style="display: flex; flex-direction: column; gap: 2rem;">
+                <div style="display: flex; flex-direction: column;">
+                    <span>Banner only</span>
+                    <div class="starfield--band" style="width: 100%;">
+                        <div class="starfield" style="width: 100%; height:10vh;">
+                        </div>
                     </div>
                 </div>
 
-                <div style="margin-bottom: 20vh;"></div>
+                <div style="display: flex; flex-direction: column; margin-top: 10vh;">
+                    <div>Banner with underline</div>
+                    <div class="starfield--band" style="width: 100%;">
+                        <div class="starfield" style="width: 100%; height:10vh;">
+                        </div>
+                        <div class="startfield__underline"></div>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 5vh;"></div>
             </div>
         </section>
         <hr>

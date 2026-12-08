@@ -388,10 +388,11 @@ a:visited {
   --starfield-angle: -6deg;
   transform: skewY(var(--starfield-skew));
 }
+
 /* Wrap band content in this to keep text and buttons level */
-.starfield--band > .starfield__content {
+/* .starfield--band > .starfield__content {
   transform: skewY(calc(var(--starfield-skew) * -1));
-}
+} */
 
 /* Variant 2: card media with a slanted bottom edge. The box stays straight;
    clip-path cuts the edge (decorative, never on a focusable element). */
@@ -409,4 +410,14 @@ a:visited {
   .starfield::before {
     display: none;
   }
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--color-antique-gold);
+}
+
+div.startfield__underline {
+  border-top: 2px solid var(--color-gold);
+  margin-top: 1rem;
 }
