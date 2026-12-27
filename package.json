@@ -22,6 +22,7 @@
     "eslint-plugin-import": "^2.25.4",
     "eslint-plugin-prettier": "^4.0.0",
     "prettier": "2.6.0",
-    "vite": "^8.4.6"
+    "vite": "^8.4.6",
+    "vite-plugin-a11y": "^0.1.1"
   }
 }
