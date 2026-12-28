@@ -1,8 +1,9 @@
 {
   "name": "vitran96-portfolio",
   "version": "1.0.0",
-  "description": "",
+  "description": "My portfolio + Blog",
   "main": "main.js",
+  "type": "module",
   "scripts": {
     "start": "vite"
   },

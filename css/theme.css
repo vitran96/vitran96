@@ -1,22 +1,12 @@
-/* @font-face {
-  font-family: "Cinzel";
-  src: url("/assets/fonts/Cinzel/Cinzel-VariableFont_wght.ttf");
-} */
-
-/* @font-face {
-  font-family: "EB_Garamond";
-  src: url("/assets/fonts/EB_Garamond/EBGaramond-VariableFont_wght.ttf");
-} */
-
 :root {
   /* 1rem=16px */
   /* font */
   --font-primary: "Cinzel";
   --font-primary-fallback: "serif";
-  --font-secondary: "EB_Garamond";
+  --font-secondary: "Cormorant_Garamond";
   --font-secondary: "serif";
-  --font-code: "Jetbrains Mono";
-  --font-code-fallback: "consola";
+  --font-code: "Jetbrains_Mono";
+  --font-code-fallback: "monospace";
 
   /* color */
   --color-night: #070b1f;
@@ -43,6 +33,9 @@
 
   /* line height */
 
+  /* weight */
+  ---weight-bold: 700;
+
   /* gap */
   --gap-s: 0.5rem;
   --gap-m: 1rem;
@@ -55,4 +48,71 @@
   --starfield-star-size: 1px; /* star diameter */
   --starfield-skew: 0deg; /* the box's own skewY, so the grid can undo it */
   --starfield-angle: 0deg; /* rotation of the star grid */
+}
+
+@font-face {
+  font-family: "JetBrains_Mono";
+  src: url(/assets/fonts/JetBrains_Mono/JetBrainsMono-VariableFont_wght.ttf)
+    format("truetype");
+}
+
+@font-face {
+  font-family: "JetBrains_Mono";
+  src: url(/assets/fonts/JetBrains_Mono/JetBrainsMono-Italic-VariableFont_wght.ttf)
+    format("truetype");
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Cinzel";
+  src: url(/assets/fonts/Cincel/Cinzel-VariableFont_wght.ttf) format("truetype");
+}
+
+@font-face {
+  font-family: "Cormorant_Garamond";
+  src: url("/assets/fonts/Cormorant_Garamond/CormorantGaramond-VariableFont_wght.ttf");
+}
+
+@font-face {
+  font-family: "Cormorant_Garamond";
+  src: url("/assets/fonts/Cormorant_Garamond/CormorantGaramond-Italic-VariableFont_wght.ttf");
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Atkinson_Hyperlegible";
+  src: url(/assets/fonts/Atkinson_Hyperlegible/AtkinsonHyperlegible-Regular.ttf)
+    format("truetype");
+}
+
+@font-face {
+  font-family: "Atkinson_Hyperlegible";
+  src: url(/assets/fonts/Atkinson_Hyperlegible/AtkinsonHyperlegible-Italic.ttf)
+    format("truetype");
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Atkinson_Hyperlegible";
+  src: url(/assets/fonts/Atkinson_Hyperlegible/AtkinsonHyperlegible-Bold.ttf)
+    format("truetype");
+  /* font-style: ; */
+  font-weight: var(---weight-bold);
+}
+
+@font-face {
+  font-family: "Atkinson_Hyperlegible";
+  src: url(/assets/fonts/Atkinson_Hyperlegible/AtkinsonHyperlegible-BoldItalic.ttf)
+    format("truetype");
+  font-style: italic;
+  font-weight: var(---weight-bold);
+}
+
+@font-face {
+  font-family: "tabler";
+  src: url("/assets/fonts/tabler/tabler-outline.woff") format("woff"),
+    url("/assets/fonts/tabler/tabler-filled.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
 }
