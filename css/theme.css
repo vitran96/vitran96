@@ -34,7 +34,12 @@
   /* line height */
 
   /* weight */
+  ---weight-thin: 100;
+  ---weight-light: 300;
+  ---weight-regular: 400;
   ---weight-bold: 700;
+  ---weight-extra-bold: 800;
+  ---weight-black: 900;
 
   /* gap */
   --gap-s: 0.5rem;
