@@ -1,10 +1,12 @@
 :root {
   /* 1rem=16px */
   /* font */
-  --font-primary: "Cinzel";
-  --font-primary-fallback: "serif";
-  --font-secondary: "Cormorant_Garamond";
-  --font-secondary: "serif";
+  --font-label: "Cinzel";
+  --font-label-fallback: "serif";
+  --font-quote: "Cormorant_Garamond";
+  --font-quote-fallback: "serif";
+  --font-body: "Atkinson_Hyperlegible";
+  --font-body-fallback: "serif";
   --font-code: "Jetbrains_Mono";
   --font-code-fallback: "monospace";
 
@@ -29,9 +31,7 @@
   --btn-focus-outline-offset: 0.25rem;
   --btn-focus-shadow-size: 0.5rem;
 
-  /* text size */
-
-  /* line height */
+  /* text size & line height */
 
   /* weight */
   ---weight-thin: 100;
@@ -55,6 +55,7 @@
   --starfield-angle: 0deg; /* rotation of the star grid */
 }
 
+/* JetBrains Mono for code and pre */
 @font-face {
   font-family: "JetBrains_Mono";
   src: url(/assets/fonts/JetBrains_Mono/JetBrainsMono-VariableFont_wght.ttf)
@@ -68,11 +69,13 @@
   font-style: italic;
 }
 
+/* Cinzel for headings, nav, labels */
 @font-face {
   font-family: "Cinzel";
   src: url(/assets/fonts/Cincel/Cinzel-VariableFont_wght.ttf) format("truetype");
 }
 
+/* Cormorant Garamond for role line, quotes, flavor labels */
 @font-face {
   font-family: "Cormorant_Garamond";
   src: url("/assets/fonts/Cormorant_Garamond/CormorantGaramond-VariableFont_wght.ttf");
@@ -84,6 +87,7 @@
   font-style: italic;
 }
 
+/* Atkinson body text */
 @font-face {
   font-family: "Atkinson_Hyperlegible";
   src: url(/assets/fonts/Atkinson_Hyperlegible/AtkinsonHyperlegible-Regular.ttf)
