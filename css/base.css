@@ -1,6 +1,6 @@
 @import url("/css/theme.css");
-@import url("/css/icon-tabler-outline.css");
 @import url("/css/icon-tabler-filled.css");
+@import url("/css/icon-tabler-outline.css");
 
 html {
   /* prevent iOS Safari auto inflating text size */
@@ -102,7 +102,8 @@ h5 {
 }
 
 button,
-.btn {
+.btn,
+.nav {
   all: unset;
 
   font-family: var(--font-label), var(--font-label-fallback);
@@ -114,13 +115,14 @@ button,
   cursor: pointer;
 
   text-transform: uppercase;
-  font-weight: 700;
+  font-weight: var(--weight-bold);
 
   transform: skewX(var(--btn-angle-revert));
 }
 
 button > span,
-.btn > span {
+.btn > span,
+.nav-item {
   display: inline-flex;
   align-items: center;
   /* top | left & right | bottom */
@@ -129,8 +131,7 @@ button > span,
   transform: skewX(var(--btn-angle));
 }
 
-.btn-primary,
-.nav-item.is-current {
+.btn-primary {
   background: var(--color-crown-gold);
   color: var(--color-night);
 }
@@ -152,10 +153,46 @@ button.is-hovered,
 button:focus-visible,
 .btn:focus-visible,
 button.is-focused,
-.btn.is-focused {
+.btn.is-focused,
+.nav:focus-visible,
+.nav.is-focused {
   outline: var(--btn-focus-outline-size) solid var(--color-white);
   outline-offset: var(--btn-focus-outline-offset);
   box-shadow: 0 0 0 var(--btn-focus-shadow-size) var(--color-night);
+}
+
+.nav {
+  font-family: var(--font-label), var(--font-label-fallback);
+  background: var(--color-surface);
+  color: var(--color-starlight);
+  border: 1px solid var(--color-gold);
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: row;
+  gap: 0.4rem;
+}
+
+.nav-item > .icon-filled {
+  rotate: -90deg;
+  margin-top: -0.2rem;
+  display: none;
+}
+
+.nav:hover,
+.nav.is-hovered {
+  background: var(--color-royal);
+  color: var(--color-pale-gold);
+}
+
+.nav.is-current {
+  background: var(--color-crown-gold);
+  color: var(--color-night);
+}
+
+.nav.is-current .icon-filled {
+  display: block;
 }
 
 a,
@@ -172,39 +209,6 @@ a:focus-visible,
 a.is-focused {
   outline: var(--btn-focus-outline-size) solid var(--color-white);
   outline-offset: var(--btn-focus-outline-offset);
-}
-
-.nav {
-  font-family: var(--font-label), var(--font-label-fallback);
-}
-
-.nav-item {
-  background: var(--color-night);
-  color: var(--color-pale-gold);
-  border: 2px solid var(--color-gold);
-}
-
-.nav-item:hover,
-.nav-item.is-hovered {
-  /*  */
-}
-
-.nav-item:focus-visible,
-.nav-item.is-focused {
-  /*  */
-}
-
-.nav-item.is-current {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  gap: var(--gap-s);
-}
-
-.nav-item.is-current:before {
-  /* TODO: replace with correct one latter using icomoon */
-  content: "*";
 }
 
 .card-content {

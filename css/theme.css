@@ -128,9 +128,16 @@
 }
 
 @font-face {
-  font-family: "tabler";
-  src: url("/assets/fonts/tabler/tabler-outline.woff") format("woff"),
-    url("/assets/fonts/tabler/tabler-filled.woff") format("woff");
+  font-family: "tabler-filled";
+  src: url("/assets/fonts/tabler/tabler-filled.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "tabler-outline";
+  src: url("/assets/fonts/tabler/tabler-outline.woff") format("woff");
   font-weight: normal;
   font-style: normal;
   font-display: block;

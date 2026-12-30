@@ -7,11 +7,11 @@
     font-style: normal;
     font-display: block;
 } */
-.icon,
-[class^="tabler-icon-"],
-[class*=" tabler-icon-"] {
+.icon-filled,
+[class^="tabler-filled-"],
+[class*=" tabler-filled-"] {
   /* Use !important to prevent extensions from overriding this font. */
-  font-family: "tabler" !important;
+  font-family: "tabler-filled" !important;
   font-style: normal;
   font-weight: normal;
   font-variant: normal;
@@ -22,3165 +22,3165 @@
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-.tabler-icon-thumb-down-filled:before {
+.tabler-filled-thumb-down:before {
   content: "\f000";
 }
-.tabler-icon-square-letter-s-filled:before {
+.tabler-filled-square-letter-s:before {
   content: "\f001";
 }
-.tabler-icon-presentation-filled:before {
+.tabler-filled-presentation:before {
   content: "\f002";
 }
-.tabler-icon-medical-cross-filled:before {
+.tabler-filled-medical-cross:before {
   content: "\f003";
 }
-.tabler-icon-hexagon-number-4-filled:before {
+.tabler-filled-hexagon-number-4:before {
   content: "\f004";
 }
-.tabler-icon-file-neutral-filled:before {
+.tabler-filled-file-neutral:before {
   content: "\f005";
 }
-.tabler-icon-crop-16-9-filled:before {
+.tabler-filled-crop-16-9:before {
   content: "\f006";
 }
-.tabler-icon-circle-letter-e-filled:before {
+.tabler-filled-circle-letter-e:before {
   content: "\f007";
 }
-.tabler-icon-briefcase-2-filled:before {
+.tabler-filled-briefcase-2:before {
   content: "\f008";
 }
-.tabler-icon-badge-vr-filled:before {
+.tabler-filled-badge-vr:before {
   content: "\f009";
 }
-.tabler-icon-test-pipe-2-filled:before {
+.tabler-filled-test-pipe-2:before {
   content: "\f00a";
 }
-.tabler-icon-square-letter-r-filled:before {
+.tabler-filled-square-letter-r:before {
   content: "\f00b";
 }
-.tabler-icon-poo-filled:before {
+.tabler-filled-poo:before {
   content: "\f00c";
 }
-.tabler-icon-map-pin-filled:before {
+.tabler-filled-map-pin:before {
   content: "\f00d";
 }
-.tabler-icon-hexagon-number-3-filled:before {
+.tabler-filled-hexagon-number-3:before {
   content: "\f00e";
 }
-.tabler-icon-file-music-filled:before {
+.tabler-filled-file-music:before {
   content: "\f00f";
 }
-.tabler-icon-crop-7-5-filled:before {
+.tabler-filled-crop-7-5:before {
   content: "\f010";
 }
-.tabler-icon-circle-letter-d-filled:before {
+.tabler-filled-circle-letter-d:before {
   content: "\f011";
 }
-.tabler-icon-briefcase-filled:before {
+.tabler-filled-briefcase:before {
   content: "\f012";
 }
-.tabler-icon-badge-vo-filled:before {
+.tabler-filled-badge-vo:before {
   content: "\f013";
 }
-.tabler-icon-template-filled:before {
+.tabler-filled-template:before {
   content: "\f014";
 }
-.tabler-icon-square-letter-q-filled:before {
+.tabler-filled-square-letter-q:before {
   content: "\f015";
 }
-.tabler-icon-polaroid-filled:before {
+.tabler-filled-polaroid:before {
   content: "\f016";
 }
-.tabler-icon-manual-gearbox-filled:before {
+.tabler-filled-manual-gearbox:before {
   content: "\f017";
 }
-.tabler-icon-hexagon-number-2-filled:before {
+.tabler-filled-hexagon-number-2:before {
   content: "\f018";
 }
-.tabler-icon-file-minus-filled:before {
+.tabler-filled-file-minus:before {
   content: "\f019";
 }
-.tabler-icon-crop-5-4-filled:before {
+.tabler-filled-crop-5-4:before {
   content: "\f01a";
 }
-.tabler-icon-circle-letter-c-filled:before {
+.tabler-filled-circle-letter-c:before {
   content: "\f01b";
 }
-.tabler-icon-bread-filled:before {
+.tabler-filled-bread:before {
   content: "\f01c";
 }
-.tabler-icon-badge-tm-filled:before {
+.tabler-filled-badge-tm:before {
   content: "\f01d";
 }
-.tabler-icon-temperature-plus-filled:before {
+.tabler-filled-temperature-plus:before {
   content: "\f01e";
 }
-.tabler-icon-square-letter-p-filled:before {
+.tabler-filled-square-letter-p:before {
   content: "\f01f";
 }
-.tabler-icon-pointer-filled:before {
+.tabler-filled-pointer:before {
   content: "\f020";
 }
-.tabler-icon-man-filled:before {
+.tabler-filled-man:before {
   content: "\f021";
 }
-.tabler-icon-hexagon-number-1-filled:before {
+.tabler-filled-hexagon-number-1:before {
   content: "\f022";
 }
-.tabler-icon-file-lambda-filled:before {
+.tabler-filled-file-lambda:before {
   content: "\f023";
 }
-.tabler-icon-crop-3-2-filled:before {
+.tabler-filled-crop-3-2:before {
   content: "\f024";
 }
-.tabler-icon-circle-letter-b-filled:before {
+.tabler-filled-circle-letter-b:before {
   content: "\f025";
 }
-.tabler-icon-brand-youtube-filled:before {
+.tabler-filled-brand-youtube:before {
   content: "\f026";
 }
-.tabler-icon-badge-sd-filled:before {
+.tabler-filled-badge-sd:before {
   content: "\f027";
 }
-.tabler-icon-temperature-minus-filled:before {
+.tabler-filled-temperature-minus:before {
   content: "\f028";
 }
-.tabler-icon-square-letter-o-filled:before {
+.tabler-filled-square-letter-o:before {
   content: "\f029";
 }
-.tabler-icon-point-filled:before {
+.tabler-filled-point:before {
   content: "\f02a";
 }
-.tabler-icon-mail-opened-filled:before {
+.tabler-filled-mail-opened:before {
   content: "\f02b";
 }
-.tabler-icon-hexagon-number-0-filled:before {
+.tabler-filled-hexagon-number-0:before {
   content: "\f02c";
 }
-.tabler-icon-file-invoice-filled:before {
+.tabler-filled-file-invoice:before {
   content: "\f02d";
 }
-.tabler-icon-crop-1-1-filled:before {
+.tabler-filled-crop-1-1:before {
   content: "\f02e";
 }
-.tabler-icon-circle-letter-a-filled:before {
+.tabler-filled-circle-letter-a:before {
   content: "\f02f";
 }
-.tabler-icon-brand-x-filled:before {
+.tabler-filled-brand-x:before {
   content: "\f030";
 }
-.tabler-icon-badges-filled:before {
+.tabler-filled-badges:before {
   content: "\f031";
 }
-.tabler-icon-tags-filled:before {
+.tabler-filled-tags:before {
   content: "\f032";
 }
-.tabler-icon-square-letter-n-filled:before {
+.tabler-filled-square-letter-n:before {
   content: "\f033";
 }
-.tabler-icon-plus-filled:before {
+.tabler-filled-plus:before {
   content: "\f034";
 }
-.tabler-icon-mail-filled:before {
+.tabler-filled-mail:before {
   content: "\f035";
 }
-.tabler-icon-hexagon-minus-filled:before {
+.tabler-filled-hexagon-minus:before {
   content: "\f036";
 }
-.tabler-icon-file-info-filled:before {
+.tabler-filled-file-info:before {
   content: "\f037";
 }
-.tabler-icon-credit-card-filled:before {
+.tabler-filled-credit-card:before {
   content: "\f038";
 }
-.tabler-icon-circle-key-filled:before {
+.tabler-filled-circle-key:before {
   content: "\f039";
 }
-.tabler-icon-brand-windows-filled:before {
+.tabler-filled-brand-windows:before {
   content: "\f03a";
 }
-.tabler-icon-badge-hd-filled:before {
+.tabler-filled-badge-hd:before {
   content: "\f03b";
 }
-.tabler-icon-tag-filled:before {
+.tabler-filled-tag:before {
   content: "\f03c";
 }
-.tabler-icon-square-letter-m-filled:before {
+.tabler-filled-square-letter-m:before {
   content: "\f03d";
 }
-.tabler-icon-playlist-filled:before {
+.tabler-filled-playlist:before {
   content: "\f03e";
 }
-.tabler-icon-magnet-filled:before {
+.tabler-filled-magnet:before {
   content: "\f03f";
 }
-.tabler-icon-hexagon-letter-z-filled:before {
+.tabler-filled-hexagon-letter-z:before {
   content: "\f040";
 }
-.tabler-icon-file-horizontal-filled:before {
+.tabler-filled-file-horizontal:before {
   content: "\f041";
 }
-.tabler-icon-copy-x-filled:before {
+.tabler-filled-copy-x:before {
   content: "\f042";
 }
-.tabler-icon-circle-dot-filled:before {
+.tabler-filled-circle-dot:before {
   content: "\f043";
 }
-.tabler-icon-brand-whatsapp-filled:before {
+.tabler-filled-brand-whatsapp:before {
   content: "\f044";
 }
-.tabler-icon-badge-cc-filled:before {
+.tabler-filled-badge-cc:before {
   content: "\f045";
 }
-.tabler-icon-table-filled:before {
+.tabler-filled-table:before {
   content: "\f046";
 }
-.tabler-icon-square-letter-l-filled:before {
+.tabler-filled-square-letter-l:before {
   content: "\f047";
 }
-.tabler-icon-player-track-prev-filled:before {
+.tabler-filled-player-track-prev:before {
   content: "\f048";
 }
-.tabler-icon-macro-filled:before {
+.tabler-filled-macro:before {
   content: "\f049";
 }
-.tabler-icon-hexagon-letter-y-filled:before {
+.tabler-filled-hexagon-letter-y:before {
   content: "\f04a";
 }
-.tabler-icon-file-function-filled:before {
+.tabler-filled-file-function:before {
   content: "\f04b";
 }
-.tabler-icon-copyright-filled:before {
+.tabler-filled-copyright:before {
   content: "\f04c";
 }
-.tabler-icon-circle-chevron-up-filled:before {
+.tabler-filled-circle-chevron-up:before {
   content: "\f04d";
 }
-.tabler-icon-brand-weibo-filled:before {
+.tabler-filled-brand-weibo:before {
   content: "\f04e";
 }
-.tabler-icon-badge-ar-filled:before {
+.tabler-filled-badge-ar:before {
   content: "\f04f";
 }
-.tabler-icon-swipe-up-filled:before {
+.tabler-filled-swipe-up:before {
   content: "\f050";
 }
-.tabler-icon-square-letter-k-filled:before {
+.tabler-filled-square-letter-k:before {
   content: "\f051";
 }
-.tabler-icon-player-track-next-filled:before {
+.tabler-filled-player-track-next:before {
   content: "\f052";
 }
-.tabler-icon-lungs-filled:before {
+.tabler-filled-lungs:before {
   content: "\f053";
 }
-.tabler-icon-hexagon-letter-x-filled:before {
+.tabler-filled-hexagon-letter-x:before {
   content: "\f054";
 }
-.tabler-icon-file-euro-filled:before {
+.tabler-filled-file-euro:before {
   content: "\f055";
 }
-.tabler-icon-copy-plus-filled:before {
+.tabler-filled-copy-plus:before {
   content: "\f056";
 }
-.tabler-icon-circle-chevrons-up-filled:before {
+.tabler-filled-circle-chevrons-up:before {
   content: "\f057";
 }
-.tabler-icon-brand-vimeo-filled:before {
+.tabler-filled-brand-vimeo:before {
   content: "\f058";
 }
-.tabler-icon-badge-ad-filled:before {
+.tabler-filled-badge-ad:before {
   content: "\f059";
 }
-.tabler-icon-swipe-right-filled:before {
+.tabler-filled-swipe-right:before {
   content: "\f05a";
 }
-.tabler-icon-square-letter-j-filled:before {
+.tabler-filled-square-letter-j:before {
   content: "\f05b";
 }
-.tabler-icon-player-stop-filled:before {
+.tabler-filled-player-stop:before {
   content: "\f05c";
 }
-.tabler-icon-lock-square-rounded-filled:before {
+.tabler-filled-lock-square-rounded:before {
   content: "\f05d";
 }
-.tabler-icon-hexagon-letter-w-filled:before {
+.tabler-filled-hexagon-letter-w:before {
   content: "\f05e";
 }
-.tabler-icon-file-download-filled:before {
+.tabler-filled-file-download:before {
   content: "\f05f";
 }
-.tabler-icon-copy-minus-filled:before {
+.tabler-filled-copy-minus:before {
   content: "\f060";
 }
-.tabler-icon-circle-chevrons-right-filled:before {
+.tabler-filled-circle-chevrons-right:before {
   content: "\f061";
 }
-.tabler-icon-brand-vercel-filled:before {
+.tabler-filled-brand-vercel:before {
   content: "\f062";
 }
-.tabler-icon-badge-8k-filled:before {
+.tabler-filled-badge-8k:before {
   content: "\f063";
 }
-.tabler-icon-swipe-left-filled:before {
+.tabler-filled-swipe-left:before {
   content: "\f064";
 }
-.tabler-icon-square-letter-i-filled:before {
+.tabler-filled-square-letter-i:before {
   content: "\f065";
 }
-.tabler-icon-player-skip-forward-filled:before {
+.tabler-filled-player-skip-forward:before {
   content: "\f066";
 }
-.tabler-icon-lock-filled:before {
+.tabler-filled-lock:before {
   content: "\f067";
 }
-.tabler-icon-hexagon-letter-v-filled:before {
+.tabler-filled-hexagon-letter-v:before {
   content: "\f068";
 }
-.tabler-icon-file-dots-filled:before {
+.tabler-filled-file-dots:before {
   content: "\f069";
 }
-.tabler-icon-copyleft-filled:before {
+.tabler-filled-copyleft:before {
   content: "\f06a";
 }
-.tabler-icon-circle-chevrons-left-filled:before {
+.tabler-filled-circle-chevrons-left:before {
   content: "\f06b";
 }
-.tabler-icon-brand-twitter-filled:before {
+.tabler-filled-brand-twitter:before {
   content: "\f06c";
 }
-.tabler-icon-badge-4k-filled:before {
+.tabler-filled-badge-4k:before {
   content: "\f06d";
 }
-.tabler-icon-swipe-down-filled:before {
+.tabler-filled-swipe-down:before {
   content: "\f06e";
 }
-.tabler-icon-square-letter-h-filled:before {
+.tabler-filled-square-letter-h:before {
   content: "\f06f";
 }
-.tabler-icon-player-skip-back-filled:before {
+.tabler-filled-player-skip-back:before {
   content: "\f070";
 }
-.tabler-icon-location-filled:before {
+.tabler-filled-location:before {
   content: "\f071";
 }
-.tabler-icon-hexagon-letter-u-filled:before {
+.tabler-filled-hexagon-letter-u:before {
   content: "\f072";
 }
-.tabler-icon-file-dollar-filled:before {
+.tabler-filled-file-dollar:before {
   content: "\f073";
 }
-.tabler-icon-copy-check-filled:before {
+.tabler-filled-copy-check:before {
   content: "\f074";
 }
-.tabler-icon-circle-chevrons-down-filled:before {
+.tabler-filled-circle-chevrons-down:before {
   content: "\f075";
 }
-.tabler-icon-brand-tumblr-filled:before {
+.tabler-filled-brand-tumblr:before {
   content: "\f076";
 }
-.tabler-icon-badge-3d-filled:before {
+.tabler-filled-badge-3d:before {
   content: "\f077";
 }
-.tabler-icon-sunset-2-filled:before {
+.tabler-filled-sunset-2:before {
   content: "\f078";
 }
-.tabler-icon-square-letter-g-filled:before {
+.tabler-filled-square-letter-g:before {
   content: "\f079";
 }
-.tabler-icon-player-record-filled:before {
+.tabler-filled-player-record:before {
   content: "\f07a";
 }
-.tabler-icon-live-view-filled:before {
+.tabler-filled-live-view:before {
   content: "\f07b";
 }
-.tabler-icon-hexagon-letter-t-filled:before {
+.tabler-filled-hexagon-letter-t:before {
   content: "\f07c";
 }
-.tabler-icon-file-digit-filled:before {
+.tabler-filled-file-digit:before {
   content: "\f07d";
 }
-.tabler-icon-copy-filled:before {
+.tabler-filled-copy:before {
   content: "\f07e";
 }
-.tabler-icon-circle-chevron-right-filled:before {
+.tabler-filled-circle-chevron-right:before {
   content: "\f07f";
 }
-.tabler-icon-brand-tinder-filled:before {
+.tabler-filled-brand-tinder:before {
   content: "\f080";
 }
-.tabler-icon-badge-filled:before {
+.tabler-filled-badge:before {
   content: "\f081";
 }
-.tabler-icon-sunset-filled:before {
+.tabler-filled-sunset:before {
   content: "\f082";
 }
-.tabler-icon-square-letter-f-filled:before {
+.tabler-filled-square-letter-f:before {
   content: "\f083";
 }
-.tabler-icon-player-play-filled:before {
+.tabler-filled-player-play:before {
   content: "\f084";
 }
-.tabler-icon-live-photo-filled:before {
+.tabler-filled-live-photo:before {
   content: "\f085";
 }
-.tabler-icon-hexagon-letter-s-filled:before {
+.tabler-filled-hexagon-letter-s:before {
   content: "\f086";
 }
-.tabler-icon-file-diff-filled:before {
+.tabler-filled-file-diff:before {
   content: "\f087";
 }
-.tabler-icon-cookie-man-filled:before {
+.tabler-filled-cookie-man:before {
   content: "\f088";
 }
-.tabler-icon-circle-chevron-left-filled:before {
+.tabler-filled-circle-chevron-left:before {
   content: "\f089";
 }
-.tabler-icon-brand-tiktok-filled:before {
+.tabler-filled-brand-tiktok:before {
   content: "\f08a";
 }
-.tabler-icon-backspace-filled:before {
+.tabler-filled-backspace:before {
   content: "\f08b";
 }
-.tabler-icon-sunrise-filled:before {
+.tabler-filled-sunrise:before {
   content: "\f08c";
 }
-.tabler-icon-square-letter-e-filled:before {
+.tabler-filled-square-letter-e:before {
   content: "\f08d";
 }
-.tabler-icon-player-pause-filled:before {
+.tabler-filled-player-pause:before {
   content: "\f08e";
 }
-.tabler-icon-list-details-filled:before {
+.tabler-filled-list-details:before {
   content: "\f08f";
 }
-.tabler-icon-hexagon-letter-r-filled:before {
+.tabler-filled-hexagon-letter-r:before {
   content: "\f090";
 }
-.tabler-icon-file-description-filled:before {
+.tabler-filled-file-description:before {
   content: "\f091";
 }
-.tabler-icon-cookie-filled:before {
+.tabler-filled-cookie:before {
   content: "\f092";
 }
-.tabler-icon-circle-chevron-down-filled:before {
+.tabler-filled-circle-chevron-down:before {
   content: "\f093";
 }
-.tabler-icon-brand-tabler-filled:before {
+.tabler-filled-brand-tabler:before {
   content: "\f094";
 }
-.tabler-icon-baby-carriage-filled:before {
+.tabler-filled-baby-carriage:before {
   content: "\f095";
 }
-.tabler-icon-sun-low-filled:before {
+.tabler-filled-sun-low:before {
   content: "\f096";
 }
-.tabler-icon-square-letter-d-filled:before {
+.tabler-filled-square-letter-d:before {
   content: "\f097";
 }
-.tabler-icon-player-eject-filled:before {
+.tabler-filled-player-eject:before {
   content: "\f098";
 }
-.tabler-icon-list-check-filled:before {
+.tabler-filled-list-check:before {
   content: "\f099";
 }
-.tabler-icon-hexagon-letter-q-filled:before {
+.tabler-filled-hexagon-letter-q:before {
   content: "\f09a";
 }
-.tabler-icon-file-delta-filled:before {
+.tabler-filled-file-delta:before {
   content: "\f09b";
 }
-.tabler-icon-contrast-2-filled:before {
+.tabler-filled-contrast-2:before {
   content: "\f09c";
 }
-.tabler-icon-circle-check-filled:before {
+.tabler-filled-circle-check:before {
   content: "\f09d";
 }
-.tabler-icon-brand-stripe-filled:before {
+.tabler-filled-brand-stripe:before {
   content: "\f09e";
 }
-.tabler-icon-award-filled:before {
+.tabler-filled-award:before {
   content: "\f09f";
 }
-.tabler-icon-sun-high-filled:before {
+.tabler-filled-sun-high:before {
   content: "\f0a0";
 }
-.tabler-icon-square-letter-c-filled:before {
+.tabler-filled-square-letter-c:before {
   content: "\f0a1";
 }
-.tabler-icon-play-card-star-filled:before {
+.tabler-filled-play-card-star:before {
   content: "\f0a2";
 }
-.tabler-icon-list-filled:before {
+.tabler-filled-list:before {
   content: "\f0a3";
 }
-.tabler-icon-hexagon-letter-p-filled:before {
+.tabler-filled-hexagon-letter-p:before {
   content: "\f0a4";
 }
-.tabler-icon-file-cv-filled:before {
+.tabler-filled-file-cv:before {
   content: "\f0a5";
 }
-.tabler-icon-contrast-filled:before {
+.tabler-filled-contrast:before {
   content: "\f0a6";
 }
-.tabler-icon-circle-caret-up-filled:before {
+.tabler-filled-circle-caret-up:before {
   content: "\f0a7";
 }
-.tabler-icon-brand-steam-filled:before {
+.tabler-filled-brand-steam:before {
   content: "\f0a8";
 }
-.tabler-icon-automatic-gearbox-filled:before {
+.tabler-filled-automatic-gearbox:before {
   content: "\f0a9";
 }
-.tabler-icon-sunglasses-filled:before {
+.tabler-filled-sunglasses:before {
   content: "\f0aa";
 }
-.tabler-icon-square-letter-b-filled:before {
+.tabler-filled-square-letter-b:before {
   content: "\f0ab";
 }
-.tabler-icon-play-card-q-filled:before {
+.tabler-filled-play-card-q:before {
   content: "\f0ac";
 }
-.tabler-icon-link-filled:before {
+.tabler-filled-link:before {
   content: "\f0ad";
 }
-.tabler-icon-hexagon-letter-o-filled:before {
+.tabler-filled-hexagon-letter-o:before {
   content: "\f0ae";
 }
-.tabler-icon-file-code-2-filled:before {
+.tabler-filled-file-code-2:before {
   content: "\f0af";
 }
-.tabler-icon-container-filled:before {
+.tabler-filled-container:before {
   content: "\f0b0";
 }
-.tabler-icon-circle-caret-right-filled:before {
+.tabler-filled-circle-caret-right:before {
   content: "\f0b1";
 }
-.tabler-icon-brand-spotify-filled:before {
+.tabler-filled-brand-spotify:before {
   content: "\f0b2";
 }
-.tabler-icon-atom-2-filled:before {
+.tabler-filled-atom-2:before {
   content: "\f0b3";
 }
-.tabler-icon-sun-filled:before {
+.tabler-filled-sun:before {
   content: "\f0b4";
 }
-.tabler-icon-square-letter-a-filled:before {
+.tabler-filled-square-letter-a:before {
   content: "\f0b5";
 }
-.tabler-icon-play-card-k-filled:before {
+.tabler-filled-play-card-k:before {
   content: "\f0b6";
 }
-.tabler-icon-lifebuoy-filled:before {
+.tabler-filled-lifebuoy:before {
   content: "\f0b7";
 }
-.tabler-icon-hexagon-letter-n-filled:before {
+.tabler-filled-hexagon-letter-n:before {
   content: "\f0b8";
 }
-.tabler-icon-file-code-filled:before {
+.tabler-filled-file-code:before {
   content: "\f0b9";
 }
-.tabler-icon-confetti-filled:before {
+.tabler-filled-confetti:before {
   content: "\f0ba";
 }
-.tabler-icon-circle-caret-left-filled:before {
+.tabler-filled-circle-caret-left:before {
   content: "\f0bb";
 }
-.tabler-icon-brand-snapchat-filled:before {
+.tabler-filled-brand-snapchat:before {
   content: "\f0bc";
 }
-.tabler-icon-asset-filled:before {
+.tabler-filled-asset:before {
   content: "\f0bd";
 }
-.tabler-icon-steering-wheel-filled:before {
+.tabler-filled-steering-wheel:before {
   content: "\f0be";
 }
-.tabler-icon-square-f9-filled:before {
+.tabler-filled-square-f9:before {
   content: "\f0bf";
 }
-.tabler-icon-play-card-j-filled:before {
+.tabler-filled-play-card-j:before {
   content: "\f0c0";
 }
-.tabler-icon-library-plus-filled:before {
+.tabler-filled-library-plus:before {
   content: "\f0c1";
 }
-.tabler-icon-hexagon-letter-m-filled:before {
+.tabler-filled-hexagon-letter-m:before {
   content: "\f0c2";
 }
-.tabler-icon-file-check-filled:before {
+.tabler-filled-file-check:before {
   content: "\f0c3";
 }
-.tabler-icon-cone-2-filled:before {
+.tabler-filled-cone-2:before {
   content: "\f0c4";
 }
-.tabler-icon-circle-caret-down-filled:before {
+.tabler-filled-circle-caret-down:before {
   content: "\f0c5";
 }
-.tabler-icon-brand-sketch-filled:before {
+.tabler-filled-brand-sketch:before {
   content: "\f0c6";
 }
-.tabler-icon-assembly-filled:before {
+.tabler-filled-assembly:before {
   content: "\f0c7";
 }
-.tabler-icon-stars-filled:before {
+.tabler-filled-stars:before {
   content: "\f0c8";
 }
-.tabler-icon-square-f8-filled:before {
+.tabler-filled-square-f8:before {
   content: "\f0c9";
 }
-.tabler-icon-play-card-a-filled:before {
+.tabler-filled-play-card-a:before {
   content: "\f0ca";
 }
-.tabler-icon-library-filled:before {
+.tabler-filled-library:before {
   content: "\f0cb";
 }
-.tabler-icon-hexagon-letter-l-filled:before {
+.tabler-filled-hexagon-letter-l:before {
   content: "\f0cc";
 }
-.tabler-icon-file-analytics-filled:before {
+.tabler-filled-file-analytics:before {
   content: "\f0cd";
 }
-.tabler-icon-cone-filled:before {
+.tabler-filled-cone:before {
   content: "\f0ce";
 }
-.tabler-icon-circle-arrow-up-right-filled:before {
+.tabler-filled-circle-arrow-up-right:before {
   content: "\f0cf";
 }
-.tabler-icon-brand-signal-filled:before {
+.tabler-filled-brand-signal:before {
   content: "\f0d0";
 }
-.tabler-icon-aspect-ratio-filled:before {
+.tabler-filled-aspect-ratio:before {
   content: "\f0d1";
 }
-.tabler-icon-star-half-filled:before {
+.tabler-filled-star-half:before {
   content: "\f0d2";
 }
-.tabler-icon-square-f7-filled:before {
+.tabler-filled-square-f7:before {
   content: "\f0d3";
 }
-.tabler-icon-play-card-10-filled:before {
+.tabler-filled-play-card-10:before {
   content: "\f0d4";
 }
-.tabler-icon-lemon-2-filled:before {
+.tabler-filled-lemon-2:before {
   content: "\f0d5";
 }
-.tabler-icon-hexagon-letter-k-filled:before {
+.tabler-filled-hexagon-letter-k:before {
   content: "\f0d6";
 }
-.tabler-icon-file-filled:before {
+.tabler-filled-file:before {
   content: "\f0d7";
 }
-.tabler-icon-compass-filled:before {
+.tabler-filled-compass:before {
   content: "\f0d8";
 }
-.tabler-icon-circle-arrow-up-left-filled:before {
+.tabler-filled-circle-arrow-up-left:before {
   content: "\f0d9";
 }
-.tabler-icon-brand-pinterest-filled:before {
+.tabler-filled-brand-pinterest:before {
   content: "\f0da";
 }
-.tabler-icon-article-filled:before {
+.tabler-filled-article:before {
   content: "\f0db";
 }
-.tabler-icon-star-filled:before {
+.tabler-filled-star:before {
   content: "\f0dc";
 }
-.tabler-icon-square-f6-filled:before {
+.tabler-filled-square-f6:before {
   content: "\f0dd";
 }
-.tabler-icon-play-card-9-filled:before {
+.tabler-filled-play-card-9:before {
   content: "\f0de";
 }
-.tabler-icon-lego-filled:before {
+.tabler-filled-lego:before {
   content: "\f0df";
 }
-.tabler-icon-hexagon-letter-j-filled:before {
+.tabler-filled-hexagon-letter-j:before {
   content: "\f0e0";
 }
-.tabler-icon-fidget-spinner-filled:before {
+.tabler-filled-fidget-spinner:before {
   content: "\f0e1";
 }
-.tabler-icon-columns-3-filled:before {
+.tabler-filled-columns-3:before {
   content: "\f0e2";
 }
-.tabler-icon-circle-arrow-up-filled:before {
+.tabler-filled-circle-arrow-up:before {
   content: "\f0e3";
 }
-.tabler-icon-brand-paypal-filled:before {
+.tabler-filled-brand-paypal:before {
   content: "\f0e4";
 }
-.tabler-icon-artboard-filled:before {
+.tabler-filled-artboard:before {
   content: "\f0e5";
 }
-.tabler-icon-stack-3-filled:before {
+.tabler-filled-stack-3:before {
   content: "\f0e6";
 }
-.tabler-icon-square-f5-filled:before {
+.tabler-filled-square-f5:before {
   content: "\f0e7";
 }
-.tabler-icon-play-card-8-filled:before {
+.tabler-filled-play-card-8:before {
   content: "\f0e8";
 }
-.tabler-icon-leaf-filled:before {
+.tabler-filled-leaf:before {
   content: "\f0e9";
 }
-.tabler-icon-hexagon-letter-i-filled:before {
+.tabler-filled-hexagon-letter-i:before {
   content: "\f0ea";
 }
-.tabler-icon-ferry-filled:before {
+.tabler-filled-ferry:before {
   content: "\f0eb";
 }
-.tabler-icon-columns-2-filled:before {
+.tabler-filled-columns-2:before {
   content: "\f0ec";
 }
-.tabler-icon-circle-arrow-right-filled:before {
+.tabler-filled-circle-arrow-right:before {
   content: "\f0ed";
 }
-.tabler-icon-brand-patreon-filled:before {
+.tabler-filled-brand-patreon:before {
   content: "\f0ee";
 }
-.tabler-icon-arrow-up-square-filled:before {
+.tabler-filled-arrow-up-square:before {
   content: "\f0ef";
 }
-.tabler-icon-stack-2-filled:before {
+.tabler-filled-stack-2:before {
   content: "\f0f0";
 }
-.tabler-icon-square-f4-filled:before {
+.tabler-filled-square-f4:before {
   content: "\f0f1";
 }
-.tabler-icon-play-card-7-filled:before {
+.tabler-filled-play-card-7:before {
   content: "\f0f2";
 }
-.tabler-icon-layout-sidebar-right-expand-filled:before {
+.tabler-filled-layout-sidebar-right-expand:before {
   content: "\f0f3";
 }
-.tabler-icon-hexagon-letter-h-filled:before {
+.tabler-filled-hexagon-letter-h:before {
   content: "\f0f4";
 }
-.tabler-icon-fence-filled:before {
+.tabler-filled-fence:before {
   content: "\f0f5";
 }
-.tabler-icon-columns-1-filled:before {
+.tabler-filled-columns-1:before {
   content: "\f0f6";
 }
-.tabler-icon-circle-arrow-left-filled:before {
+.tabler-filled-circle-arrow-left:before {
   content: "\f0f7";
 }
-.tabler-icon-brand-opera-filled:before {
+.tabler-filled-brand-opera:before {
   content: "\f0f8";
 }
-.tabler-icon-arrow-up-rhombus-filled:before {
+.tabler-filled-arrow-up-rhombus:before {
   content: "\f0f9";
 }
-.tabler-icon-stack-filled:before {
+.tabler-filled-stack:before {
   content: "\f0fa";
 }
-.tabler-icon-square-f3-filled:before {
+.tabler-filled-square-f3:before {
   content: "\f0fb";
 }
-.tabler-icon-play-card-6-filled:before {
+.tabler-filled-play-card-6:before {
   content: "\f0fc";
 }
-.tabler-icon-layout-sidebar-right-collapse-filled:before {
+.tabler-filled-layout-sidebar-right-collapse:before {
   content: "\f0fd";
 }
-.tabler-icon-hexagon-letter-g-filled:before {
+.tabler-filled-hexagon-letter-g:before {
   content: "\f0fe";
 }
-.tabler-icon-feather-filled:before {
+.tabler-filled-feather:before {
   content: "\f0ff";
 }
-.tabler-icon-coin-yuan-filled:before {
+.tabler-filled-coin-yuan:before {
   content: "\f100";
 }
-.tabler-icon-circle-arrow-down-right-filled:before {
+.tabler-filled-circle-arrow-down-right:before {
   content: "\f101";
 }
-.tabler-icon-brand-open-source-filled:before {
+.tabler-filled-brand-open-source:before {
   content: "\f102";
 }
-.tabler-icon-arrow-up-circle-filled:before {
+.tabler-filled-arrow-up-circle:before {
   content: "\f103";
 }
-.tabler-icon-square-x-filled:before {
+.tabler-filled-square-x:before {
   content: "\f104";
 }
-.tabler-icon-square-f2-filled:before {
+.tabler-filled-square-f2:before {
   content: "\f105";
 }
-.tabler-icon-play-card-5-filled:before {
+.tabler-filled-play-card-5:before {
   content: "\f106";
 }
-.tabler-icon-layout-sidebar-right-filled:before {
+.tabler-filled-layout-sidebar-right:before {
   content: "\f107";
 }
-.tabler-icon-hexagon-letter-f-filled:before {
+.tabler-filled-hexagon-letter-f:before {
   content: "\f108";
 }
-.tabler-icon-favicon-filled:before {
+.tabler-filled-favicon:before {
   content: "\f109";
 }
-.tabler-icon-coin-yen-filled:before {
+.tabler-filled-coin-yen:before {
   content: "\f10a";
 }
-.tabler-icon-circle-arrow-down-left-filled:before {
+.tabler-filled-circle-arrow-down-left:before {
   content: "\f10b";
 }
-.tabler-icon-brand-messenger-filled:before {
+.tabler-filled-brand-messenger:before {
   content: "\f10c";
 }
-.tabler-icon-arrow-right-square-filled:before {
+.tabler-filled-arrow-right-square:before {
   content: "\f10d";
 }
-.tabler-icon-squares-filled:before {
+.tabler-filled-squares:before {
   content: "\f10e";
 }
-.tabler-icon-square-f1-filled:before {
+.tabler-filled-square-f1:before {
   content: "\f10f";
 }
-.tabler-icon-play-card-4-filled:before {
+.tabler-filled-play-card-4:before {
   content: "\f110";
 }
-.tabler-icon-layout-sidebar-left-expand-filled:before {
+.tabler-filled-layout-sidebar-left-expand:before {
   content: "\f111";
 }
-.tabler-icon-hexagon-letter-e-filled:before {
+.tabler-filled-hexagon-letter-e:before {
   content: "\f112";
 }
-.tabler-icon-face-mask-filled:before {
+.tabler-filled-face-mask:before {
   content: "\f113";
 }
-.tabler-icon-coin-taka-filled:before {
+.tabler-filled-coin-taka:before {
   content: "\f114";
 }
-.tabler-icon-circle-arrow-down-filled:before {
+.tabler-filled-circle-arrow-down:before {
   content: "\f115";
 }
-.tabler-icon-brand-linkedin-filled:before {
+.tabler-filled-brand-linkedin:before {
   content: "\f116";
 }
-.tabler-icon-arrow-right-rhombus-filled:before {
+.tabler-filled-arrow-right-rhombus:before {
   content: "\f117";
 }
-.tabler-icon-square-rounded-x-filled:before {
+.tabler-filled-square-rounded-x:before {
   content: "\f118";
 }
-.tabler-icon-square-f0-filled:before {
+.tabler-filled-square-f0:before {
   content: "\f119";
 }
-.tabler-icon-play-card-3-filled:before {
+.tabler-filled-play-card-3:before {
   content: "\f11a";
 }
-.tabler-icon-layout-sidebar-left-collapse-filled:before {
+.tabler-filled-layout-sidebar-left-collapse:before {
   content: "\f11b";
 }
-.tabler-icon-hexagon-letter-d-filled:before {
+.tabler-filled-hexagon-letter-d:before {
   content: "\f11c";
 }
-.tabler-icon-eye-table-filled:before {
+.tabler-filled-eye-table:before {
   content: "\f11d";
 }
-.tabler-icon-coin-rupee-filled:before {
+.tabler-filled-coin-rupee:before {
   content: "\f11e";
 }
-.tabler-icon-circle-filled:before {
+.tabler-filled-circle:before {
   content: "\f11f";
 }
-.tabler-icon-brand-kick-filled:before {
+.tabler-filled-brand-kick:before {
   content: "\f120";
 }
-.tabler-icon-arrow-right-circle-filled:before {
+.tabler-filled-arrow-right-circle:before {
   content: "\f121";
 }
-.tabler-icon-square-rounded-plus-filled:before {
+.tabler-filled-square-rounded-plus:before {
   content: "\f122";
 }
-.tabler-icon-square-dot-filled:before {
+.tabler-filled-square-dot:before {
   content: "\f123";
 }
-.tabler-icon-play-card-2-filled:before {
+.tabler-filled-play-card-2:before {
   content: "\f124";
 }
-.tabler-icon-layout-sidebar-filled:before {
+.tabler-filled-layout-sidebar:before {
   content: "\f125";
 }
-.tabler-icon-hexagon-letter-c-filled:before {
+.tabler-filled-hexagon-letter-c:before {
   content: "\f126";
 }
-.tabler-icon-eyeglass-2-filled:before {
+.tabler-filled-eyeglass-2:before {
   content: "\f127";
 }
-.tabler-icon-coin-pound-filled:before {
+.tabler-filled-coin-pound:before {
   content: "\f128";
 }
-.tabler-icon-christmas-tree-filled:before {
+.tabler-filled-christmas-tree:before {
   content: "\f129";
 }
-.tabler-icon-brand-instagram-filled:before {
+.tabler-filled-brand-instagram:before {
   content: "\f12a";
 }
-.tabler-icon-arrow-move-up-filled:before {
+.tabler-filled-arrow-move-up:before {
   content: "\f12b";
 }
-.tabler-icon-square-rounded-number-9-filled:before {
+.tabler-filled-square-rounded-number-9:before {
   content: "\f12c";
 }
-.tabler-icon-square-chevron-up-filled:before {
+.tabler-filled-square-chevron-up:before {
   content: "\f12d";
 }
-.tabler-icon-play-card-1-filled:before {
+.tabler-filled-play-card-1:before {
   content: "\f12e";
 }
-.tabler-icon-layout-navbar-expand-filled:before {
+.tabler-filled-layout-navbar-expand:before {
   content: "\f12f";
 }
-.tabler-icon-hexagon-letter-b-filled:before {
+.tabler-filled-hexagon-letter-b:before {
   content: "\f130";
 }
-.tabler-icon-eyeglass-filled:before {
+.tabler-filled-eyeglass:before {
   content: "\f131";
 }
-.tabler-icon-coin-monero-filled:before {
+.tabler-filled-coin-monero:before {
   content: "\f132";
 }
-.tabler-icon-chevron-right-filled:before {
+.tabler-filled-chevron-right:before {
   content: "\f133";
 }
-.tabler-icon-brand-google-filled:before {
+.tabler-filled-brand-google:before {
   content: "\f134";
 }
-.tabler-icon-arrow-move-right-filled:before {
+.tabler-filled-arrow-move-right:before {
   content: "\f135";
 }
-.tabler-icon-square-rounded-number-8-filled:before {
+.tabler-filled-square-rounded-number-8:before {
   content: "\f136";
 }
-.tabler-icon-square-chevrons-up-filled:before {
+.tabler-filled-square-chevrons-up:before {
   content: "\f137";
 }
-.tabler-icon-play-card-filled:before {
+.tabler-filled-play-card:before {
   content: "\f138";
 }
-.tabler-icon-layout-navbar-collapse-filled:before {
+.tabler-filled-layout-navbar-collapse:before {
   content: "\f139";
 }
-.tabler-icon-hexagon-letter-a-filled:before {
+.tabler-filled-hexagon-letter-a:before {
   content: "\f13a";
 }
-.tabler-icon-eye-filled:before {
+.tabler-filled-eye:before {
   content: "\f13b";
 }
-.tabler-icon-coin-euro-filled:before {
+.tabler-filled-coin-euro:before {
   content: "\f13c";
 }
-.tabler-icon-chevron-down-filled:before {
+.tabler-filled-chevron-down:before {
   content: "\f13d";
 }
-.tabler-icon-brand-github-filled:before {
+.tabler-filled-brand-github:before {
   content: "\f13e";
 }
-.tabler-icon-arrow-move-left-filled:before {
+.tabler-filled-arrow-move-left:before {
   content: "\f13f";
 }
-.tabler-icon-square-rounded-number-7-filled:before {
+.tabler-filled-square-rounded-number-7:before {
   content: "\f140";
 }
-.tabler-icon-square-chevrons-right-filled:before {
+.tabler-filled-square-chevrons-right:before {
   content: "\f141";
 }
-.tabler-icon-plane-tilt-filled:before {
+.tabler-filled-plane-tilt:before {
   content: "\f142";
 }
-.tabler-icon-layout-navbar-filled:before {
+.tabler-filled-layout-navbar:before {
   content: "\f143";
 }
-.tabler-icon-hexagon-filled:before {
+.tabler-filled-hexagon:before {
   content: "\f144";
 }
-.tabler-icon-external-link-filled:before {
+.tabler-filled-external-link:before {
   content: "\f145";
 }
-.tabler-icon-coin-bitcoin-filled:before {
+.tabler-filled-coin-bitcoin:before {
   content: "\f146";
 }
-.tabler-icon-chess-rook-filled:before {
+.tabler-filled-chess-rook:before {
   content: "\f147";
 }
-.tabler-icon-brand-facebook-filled:before {
+.tabler-filled-brand-facebook:before {
   content: "\f148";
 }
-.tabler-icon-arrow-move-down-filled:before {
+.tabler-filled-arrow-move-down:before {
   content: "\f149";
 }
-.tabler-icon-square-rounded-number-6-filled:before {
+.tabler-filled-square-rounded-number-6:before {
   content: "\f14a";
 }
-.tabler-icon-square-chevrons-left-filled:before {
+.tabler-filled-square-chevrons-left:before {
   content: "\f14b";
 }
-.tabler-icon-plane-departure-filled:before {
+.tabler-filled-plane-departure:before {
   content: "\f14c";
 }
-.tabler-icon-layout-list-filled:before {
+.tabler-filled-layout-list:before {
   content: "\f14d";
 }
-.tabler-icon-help-triangle-filled:before {
+.tabler-filled-help-triangle:before {
   content: "\f14e";
 }
-.tabler-icon-exposure-filled:before {
+.tabler-filled-exposure:before {
   content: "\f14f";
 }
-.tabler-icon-coin-filled:before {
+.tabler-filled-coin:before {
   content: "\f150";
 }
-.tabler-icon-chess-queen-filled:before {
+.tabler-filled-chess-queen:before {
   content: "\f151";
 }
-.tabler-icon-brand-dribbble-filled:before {
+.tabler-filled-brand-dribbble:before {
   content: "\f152";
 }
-.tabler-icon-arrow-left-square-filled:before {
+.tabler-filled-arrow-left-square:before {
   content: "\f153";
 }
-.tabler-icon-square-rounded-number-5-filled:before {
+.tabler-filled-square-rounded-number-5:before {
   content: "\f154";
 }
-.tabler-icon-square-chevrons-down-filled:before {
+.tabler-filled-square-chevrons-down:before {
   content: "\f155";
 }
-.tabler-icon-plane-arrival-filled:before {
+.tabler-filled-plane-arrival:before {
   content: "\f156";
 }
-.tabler-icon-layout-kanban-filled:before {
+.tabler-filled-layout-kanban:before {
   content: "\f157";
 }
-.tabler-icon-help-square-rounded-filled:before {
+.tabler-filled-help-square-rounded:before {
   content: "\f158";
 }
-.tabler-icon-explicit-filled:before {
+.tabler-filled-explicit:before {
   content: "\f159";
 }
-.tabler-icon-code-circle-2-filled:before {
+.tabler-filled-code-circle-2:before {
   content: "\f15a";
 }
-.tabler-icon-chess-knight-filled:before {
+.tabler-filled-chess-knight:before {
   content: "\f15b";
 }
-.tabler-icon-brand-discord-filled:before {
+.tabler-filled-brand-discord:before {
   content: "\f15c";
 }
-.tabler-icon-arrow-left-rhombus-filled:before {
+.tabler-filled-arrow-left-rhombus:before {
   content: "\f15d";
 }
-.tabler-icon-square-rounded-number-4-filled:before {
+.tabler-filled-square-rounded-number-4:before {
   content: "\f15e";
 }
-.tabler-icon-square-chevron-right-filled:before {
+.tabler-filled-square-chevron-right:before {
   content: "\f15f";
 }
-.tabler-icon-plane-filled:before {
+.tabler-filled-plane:before {
   content: "\f160";
 }
-.tabler-icon-layout-grid-filled:before {
+.tabler-filled-layout-grid:before {
   content: "\f161";
 }
-.tabler-icon-help-square-filled:before {
+.tabler-filled-help-square:before {
   content: "\f162";
 }
-.tabler-icon-exclamation-circle-filled:before {
+.tabler-filled-exclamation-circle:before {
   content: "\f163";
 }
-.tabler-icon-code-circle-filled:before {
+.tabler-filled-code-circle:before {
   content: "\f164";
 }
-.tabler-icon-chess-king-filled:before {
+.tabler-filled-chess-king:before {
   content: "\f165";
 }
-.tabler-icon-brand-bitbucket-filled:before {
+.tabler-filled-brand-bitbucket:before {
   content: "\f166";
 }
-.tabler-icon-arrow-left-circle-filled:before {
+.tabler-filled-arrow-left-circle:before {
   content: "\f167";
 }
-.tabler-icon-square-rounded-number-3-filled:before {
+.tabler-filled-square-rounded-number-3:before {
   content: "\f168";
 }
-.tabler-icon-square-chevron-left-filled:before {
+.tabler-filled-square-chevron-left:before {
   content: "\f169";
 }
-.tabler-icon-pizza-filled:before {
+.tabler-filled-pizza:before {
   content: "\f16a";
 }
-.tabler-icon-layout-distribute-vertical-filled:before {
+.tabler-filled-layout-distribute-vertical:before {
   content: "\f16b";
 }
-.tabler-icon-help-octagon-filled:before {
+.tabler-filled-help-octagon:before {
   content: "\f16c";
 }
-.tabler-icon-exchange-filled:before {
+.tabler-filled-exchange:before {
   content: "\f16d";
 }
-.tabler-icon-clubs-filled:before {
+.tabler-filled-clubs:before {
   content: "\f16e";
 }
-.tabler-icon-chess-bishop-filled:before {
+.tabler-filled-chess-bishop:before {
   content: "\f16f";
 }
-.tabler-icon-brand-apple-filled:before {
+.tabler-filled-brand-apple:before {
   content: "\f170";
 }
-.tabler-icon-arrow-guide-filled:before {
+.tabler-filled-arrow-guide:before {
   content: "\f171";
 }
-.tabler-icon-square-rounded-number-2-filled:before {
+.tabler-filled-square-rounded-number-2:before {
   content: "\f172";
 }
-.tabler-icon-square-chevron-down-filled:before {
+.tabler-filled-square-chevron-down:before {
   content: "\f173";
 }
-.tabler-icon-pinned-filled:before {
+.tabler-filled-pinned:before {
   content: "\f174";
 }
-.tabler-icon-layout-distribute-horizontal-filled:before {
+.tabler-filled-layout-distribute-horizontal:before {
   content: "\f175";
 }
-.tabler-icon-help-hexagon-filled:before {
+.tabler-filled-help-hexagon:before {
   content: "\f176";
 }
-.tabler-icon-escalator-up-filled:before {
+.tabler-filled-escalator-up:before {
   content: "\f177";
 }
-.tabler-icon-clover-filled:before {
+.tabler-filled-clover:before {
   content: "\f178";
 }
-.tabler-icon-chess-filled:before {
+.tabler-filled-chess:before {
   content: "\f179";
 }
-.tabler-icon-brand-angular-filled:before {
+.tabler-filled-brand-angular:before {
   content: "\f17a";
 }
-.tabler-icon-arrow-down-square-filled:before {
+.tabler-filled-arrow-down-square:before {
   content: "\f17b";
 }
-.tabler-icon-square-rounded-number-1-filled:before {
+.tabler-filled-square-rounded-number-1:before {
   content: "\f17c";
 }
-.tabler-icon-square-check-filled:before {
+.tabler-filled-square-check:before {
   content: "\f17d";
 }
-.tabler-icon-pin-filled:before {
+.tabler-filled-pin:before {
   content: "\f17e";
 }
-.tabler-icon-layout-dashboard-filled:before {
+.tabler-filled-layout-dashboard:before {
   content: "\f17f";
 }
-.tabler-icon-help-circle-filled:before {
+.tabler-filled-help-circle:before {
   content: "\f180";
 }
-.tabler-icon-escalator-down-filled:before {
+.tabler-filled-escalator-down:before {
   content: "\f181";
 }
-.tabler-icon-cloud-data-connection-filled:before {
+.tabler-filled-cloud-data-connection:before {
   content: "\f182";
 }
-.tabler-icon-cherry-filled:before {
+.tabler-filled-cherry:before {
   content: "\f183";
 }
-.tabler-icon-box-multiple-filled:before {
+.tabler-filled-box-multiple:before {
   content: "\f184";
 }
-.tabler-icon-arrow-down-rhombus-filled:before {
+.tabler-filled-arrow-down-rhombus:before {
   content: "\f185";
 }
-.tabler-icon-square-rounded-number-0-filled:before {
+.tabler-filled-square-rounded-number-0:before {
   content: "\f186";
 }
-.tabler-icon-square-asterisk-filled:before {
+.tabler-filled-square-asterisk:before {
   content: "\f187";
 }
-.tabler-icon-pill-filled:before {
+.tabler-filled-pill:before {
   content: "\f188";
 }
-.tabler-icon-layout-cards-filled:before {
+.tabler-filled-layout-cards:before {
   content: "\f189";
 }
-.tabler-icon-help-filled:before {
+.tabler-filled-help:before {
   content: "\f18a";
 }
-.tabler-icon-escalator-filled:before {
+.tabler-filled-escalator:before {
   content: "\f18b";
 }
-.tabler-icon-cloud-computing-filled:before {
+.tabler-filled-cloud-computing:before {
   content: "\f18c";
 }
-.tabler-icon-chef-hat-filled:before {
+.tabler-filled-chef-hat:before {
   content: "\f18d";
 }
-.tabler-icon-box-align-top-right-filled:before {
+.tabler-filled-box-align-top-right:before {
   content: "\f18e";
 }
-.tabler-icon-arrow-down-circle-filled:before {
+.tabler-filled-arrow-down-circle:before {
   content: "\f18f";
 }
-.tabler-icon-square-rounded-minus-filled:before {
+.tabler-filled-square-rounded-minus:before {
   content: "\f190";
 }
-.tabler-icon-square-arrow-up-filled:before {
+.tabler-filled-square-arrow-up:before {
   content: "\f191";
 }
-.tabler-icon-pig-filled:before {
+.tabler-filled-pig:before {
   content: "\f192";
 }
-.tabler-icon-layout-bottombar-expand-filled:before {
+.tabler-filled-layout-bottombar-expand:before {
   content: "\f193";
 }
-.tabler-icon-helicopter-landing-filled:before {
+.tabler-filled-helicopter-landing:before {
   content: "\f194";
 }
-.tabler-icon-engine-filled:before {
+.tabler-filled-engine:before {
   content: "\f195";
 }
-.tabler-icon-cloud-filled:before {
+.tabler-filled-cloud:before {
   content: "\f196";
 }
-.tabler-icon-check-filled:before {
+.tabler-filled-check:before {
   content: "\f197";
 }
-.tabler-icon-box-align-top-left-filled:before {
+.tabler-filled-box-align-top-left:before {
   content: "\f198";
 }
-.tabler-icon-arrow-big-up-lines-filled:before {
+.tabler-filled-arrow-big-up-lines:before {
   content: "\f199";
 }
-.tabler-icon-square-rounded-letter-z-filled:before {
+.tabler-filled-square-rounded-letter-z:before {
   content: "\f19a";
 }
-.tabler-icon-square-arrow-right-filled:before {
+.tabler-filled-square-arrow-right:before {
   content: "\f19b";
 }
-.tabler-icon-picture-in-picture-top-filled:before {
+.tabler-filled-picture-in-picture-top:before {
   content: "\f19c";
 }
-.tabler-icon-layout-bottombar-collapse-filled:before {
+.tabler-filled-layout-bottombar-collapse:before {
   content: "\f19d";
 }
-.tabler-icon-helicopter-filled:before {
+.tabler-filled-helicopter:before {
   content: "\f19e";
 }
-.tabler-icon-elevator-filled:before {
+.tabler-filled-elevator:before {
   content: "\f19f";
 }
-.tabler-icon-clock-hour-12-filled:before {
+.tabler-filled-clock-hour-12:before {
   content: "\f1a0";
 }
-.tabler-icon-chart-pie-4-filled:before {
+.tabler-filled-chart-pie-4:before {
   content: "\f1a1";
 }
-.tabler-icon-box-align-top-filled:before {
+.tabler-filled-box-align-top:before {
   content: "\f1a2";
 }
-.tabler-icon-arrow-big-up-line-filled:before {
+.tabler-filled-arrow-big-up-line:before {
   content: "\f1a3";
 }
-.tabler-icon-square-rounded-letter-y-filled:before {
+.tabler-filled-square-rounded-letter-y:before {
   content: "\f1a4";
 }
-.tabler-icon-square-arrow-left-filled:before {
+.tabler-filled-square-arrow-left:before {
   content: "\f1a5";
 }
-.tabler-icon-picture-in-picture-filled:before {
+.tabler-filled-picture-in-picture:before {
   content: "\f1a6";
 }
-.tabler-icon-layout-bottombar-filled:before {
+.tabler-filled-layout-bottombar:before {
   content: "\f1a7";
 }
-.tabler-icon-heart-broken-filled:before {
+.tabler-filled-heart-broken:before {
   content: "\f1a8";
 }
-.tabler-icon-egg-fried-filled:before {
+.tabler-filled-egg-fried:before {
   content: "\f1a9";
 }
-.tabler-icon-clock-hour-11-filled:before {
+.tabler-filled-clock-hour-11:before {
   content: "\f1aa";
 }
-.tabler-icon-chart-pie-3-filled:before {
+.tabler-filled-chart-pie-3:before {
   content: "\f1ab";
 }
-.tabler-icon-box-align-right-filled:before {
+.tabler-filled-box-align-right:before {
   content: "\f1ac";
 }
-.tabler-icon-arrow-big-up-filled:before {
+.tabler-filled-arrow-big-up:before {
   content: "\f1ad";
 }
-.tabler-icon-square-rounded-letter-x-filled:before {
+.tabler-filled-square-rounded-letter-x:before {
   content: "\f1ae";
 }
-.tabler-icon-square-arrow-down-filled:before {
+.tabler-filled-square-arrow-down:before {
   content: "\f1af";
 }
-.tabler-icon-photo-filled:before {
+.tabler-filled-photo:before {
   content: "\f1b0";
 }
-.tabler-icon-layout-board-split-filled:before {
+.tabler-filled-layout-board-split:before {
   content: "\f1b1";
 }
-.tabler-icon-heart-filled:before {
+.tabler-filled-heart:before {
   content: "\f1b2";
 }
-.tabler-icon-egg-cracked-filled:before {
+.tabler-filled-egg-cracked:before {
   content: "\f1b3";
 }
-.tabler-icon-clock-hour-10-filled:before {
+.tabler-filled-clock-hour-10:before {
   content: "\f1b4";
 }
-.tabler-icon-chart-pie-2-filled:before {
+.tabler-filled-chart-pie-2:before {
   content: "\f1b5";
 }
-.tabler-icon-box-align-left-filled:before {
+.tabler-filled-box-align-left:before {
   content: "\f1b6";
 }
-.tabler-icon-arrow-big-right-lines-filled:before {
+.tabler-filled-arrow-big-right-lines:before {
   content: "\f1b7";
 }
-.tabler-icon-square-rounded-letter-w-filled:before {
+.tabler-filled-square-rounded-letter-w:before {
   content: "\f1b8";
 }
-.tabler-icon-square-filled:before {
+.tabler-filled-square:before {
   content: "\f1b9";
 }
-.tabler-icon-phone-x-filled:before {
+.tabler-filled-phone-x:before {
   content: "\f1ba";
 }
-.tabler-icon-layout-board-filled:before {
+.tabler-filled-layout-board:before {
   content: "\f1bb";
 }
-.tabler-icon-headset-filled:before {
+.tabler-filled-headset:before {
   content: "\f1bc";
 }
-.tabler-icon-egg-filled:before {
+.tabler-filled-egg:before {
   content: "\f1bd";
 }
-.tabler-icon-clock-hour-9-filled:before {
+.tabler-filled-clock-hour-9:before {
   content: "\f1be";
 }
-.tabler-icon-chart-pie-filled:before {
+.tabler-filled-chart-pie:before {
   content: "\f1bf";
 }
-.tabler-icon-box-align-bottom-right-filled:before {
+.tabler-filled-box-align-bottom-right:before {
   content: "\f1c0";
 }
-.tabler-icon-arrow-big-right-line-filled:before {
+.tabler-filled-arrow-big-right-line:before {
   content: "\f1c1";
 }
-.tabler-icon-square-rounded-letter-v-filled:before {
+.tabler-filled-square-rounded-letter-v:before {
   content: "\f1c2";
 }
-.tabler-icon-spider-filled:before {
+.tabler-filled-spider:before {
   content: "\f1c3";
 }
-.tabler-icon-phone-check-filled:before {
+.tabler-filled-phone-check:before {
   content: "\f1c4";
 }
-.tabler-icon-layout-align-top-filled:before {
+.tabler-filled-layout-align-top:before {
   content: "\f1c5";
 }
-.tabler-icon-headphones-filled:before {
+.tabler-filled-headphones:before {
   content: "\f1c6";
 }
-.tabler-icon-edit-filled:before {
+.tabler-filled-edit:before {
   content: "\f1c7";
 }
-.tabler-icon-clock-hour-8-filled:before {
+.tabler-filled-clock-hour-8:before {
   content: "\f1c8";
 }
-.tabler-icon-chart-grid-dots-filled:before {
+.tabler-filled-chart-grid-dots:before {
   content: "\f1c9";
 }
-.tabler-icon-box-align-bottom-left-filled:before {
+.tabler-filled-box-align-bottom-left:before {
   content: "\f1ca";
 }
-.tabler-icon-arrow-big-right-filled:before {
+.tabler-filled-arrow-big-right:before {
   content: "\f1cb";
 }
-.tabler-icon-zoom-scan-filled:before {
+.tabler-filled-zoom-scan:before {
   content: "\f1cc";
 }
-.tabler-icon-square-rounded-letter-u-filled:before {
+.tabler-filled-square-rounded-letter-u:before {
   content: "\f1cd";
 }
-.tabler-icon-speedboat-filled:before {
+.tabler-filled-speedboat:before {
   content: "\f1ce";
 }
-.tabler-icon-phone-calling-filled:before {
+.tabler-filled-phone-calling:before {
   content: "\f1cf";
 }
-.tabler-icon-layout-align-right-filled:before {
+.tabler-filled-layout-align-right:before {
   content: "\f1d0";
 }
-.tabler-icon-hanger-2-filled:before {
+.tabler-filled-hanger-2:before {
   content: "\f1d1";
 }
-.tabler-icon-ease-out-control-point-filled:before {
+.tabler-filled-ease-out-control-point:before {
   content: "\f1d2";
 }
-.tabler-icon-clock-hour-7-filled:before {
+.tabler-filled-clock-hour-7:before {
   content: "\f1d3";
 }
-.tabler-icon-chart-funnel-filled:before {
+.tabler-filled-chart-funnel:before {
   content: "\f1d4";
 }
-.tabler-icon-box-align-bottom-filled:before {
+.tabler-filled-box-align-bottom:before {
   content: "\f1d5";
 }
-.tabler-icon-arrow-big-left-lines-filled:before {
+.tabler-filled-arrow-big-left-lines:before {
   content: "\f1d6";
 }
-.tabler-icon-zoom-question-filled:before {
+.tabler-filled-zoom-question:before {
   content: "\f1d7";
 }
-.tabler-icon-square-rounded-letter-t-filled:before {
+.tabler-filled-square-rounded-letter-t:before {
   content: "\f1d8";
 }
-.tabler-icon-sparkles-2-filled:before {
+.tabler-filled-sparkles-2:before {
   content: "\f1d9";
 }
-.tabler-icon-phone-call-filled:before {
+.tabler-filled-phone-call:before {
   content: "\f1da";
 }
-.tabler-icon-layout-align-middle-filled:before {
+.tabler-filled-layout-align-middle:before {
   content: "\f1db";
 }
-.tabler-icon-guitar-pick-filled:before {
+.tabler-filled-guitar-pick:before {
   content: "\f1dc";
 }
-.tabler-icon-ease-in-out-control-points-filled:before {
+.tabler-filled-ease-in-out-control-points:before {
   content: "\f1dd";
 }
-.tabler-icon-clock-hour-6-filled:before {
+.tabler-filled-clock-hour-6:before {
   content: "\f1de";
 }
-.tabler-icon-chart-dots-3-filled:before {
+.tabler-filled-chart-dots-3:before {
   content: "\f1df";
 }
-.tabler-icon-bowl-spoon-filled:before {
+.tabler-filled-bowl-spoon:before {
   content: "\f1e0";
 }
-.tabler-icon-arrow-big-left-line-filled:before {
+.tabler-filled-arrow-big-left-line:before {
   content: "\f1e1";
 }
-.tabler-icon-zoom-pan-filled:before {
+.tabler-filled-zoom-pan:before {
   content: "\f1e2";
 }
-.tabler-icon-square-rounded-letter-s-filled:before {
+.tabler-filled-square-rounded-letter-s:before {
   content: "\f1e3";
 }
-.tabler-icon-sparkles-filled:before {
+.tabler-filled-sparkles:before {
   content: "\f1e4";
 }
-.tabler-icon-phone-filled:before {
+.tabler-filled-phone:before {
   content: "\f1e5";
 }
-.tabler-icon-layout-align-left-filled:before {
+.tabler-filled-layout-align-left:before {
   content: "\f1e6";
 }
-.tabler-icon-grid-pattern-filled:before {
+.tabler-filled-grid-pattern:before {
   content: "\f1e7";
 }
-.tabler-icon-ease-in-control-point-filled:before {
+.tabler-filled-ease-in-control-point:before {
   content: "\f1e8";
 }
-.tabler-icon-clock-hour-5-filled:before {
+.tabler-filled-clock-hour-5:before {
   content: "\f1e9";
 }
-.tabler-icon-chart-dots-2-filled:before {
+.tabler-filled-chart-dots-2:before {
   content: "\f1ea";
 }
-.tabler-icon-bowl-chopsticks-filled:before {
+.tabler-filled-bowl-chopsticks:before {
   content: "\f1eb";
 }
-.tabler-icon-arrow-big-left-filled:before {
+.tabler-filled-arrow-big-left:before {
   content: "\f1ec";
 }
-.tabler-icon-zoom-out-area-filled:before {
+.tabler-filled-zoom-out-area:before {
   content: "\f1ed";
 }
-.tabler-icon-square-rounded-letter-r-filled:before {
+.tabler-filled-square-rounded-letter-r:before {
   content: "\f1ee";
 }
-.tabler-icon-spade-filled:before {
+.tabler-filled-spade:before {
   content: "\f1ef";
 }
-.tabler-icon-pentagon-filled:before {
+.tabler-filled-pentagon:before {
   content: "\f1f0";
 }
-.tabler-icon-layout-align-center-filled:before {
+.tabler-filled-layout-align-center:before {
   content: "\f1f1";
 }
-.tabler-icon-graph-filled:before {
+.tabler-filled-graph:before {
   content: "\f1f2";
 }
-.tabler-icon-dumpling-filled:before {
+.tabler-filled-dumpling:before {
   content: "\f1f3";
 }
-.tabler-icon-clock-hour-4-filled:before {
+.tabler-filled-clock-hour-4:before {
   content: "\f1f4";
 }
-.tabler-icon-chart-dots-filled:before {
+.tabler-filled-chart-dots:before {
   content: "\f1f5";
 }
-.tabler-icon-bowl-filled:before {
+.tabler-filled-bowl:before {
   content: "\f1f6";
 }
-.tabler-icon-arrow-big-down-lines-filled:before {
+.tabler-filled-arrow-big-down-lines:before {
   content: "\f1f7";
 }
-.tabler-icon-zoom-out-filled:before {
+.tabler-filled-zoom-out:before {
   content: "\f1f8";
 }
-.tabler-icon-square-rounded-letter-q-filled:before {
+.tabler-filled-square-rounded-letter-q:before {
   content: "\f1f9";
 }
-.tabler-icon-soup-filled:before {
+.tabler-filled-soup:before {
   content: "\f1fa";
 }
-.tabler-icon-pennant-2-filled:before {
+.tabler-filled-pennant-2:before {
   content: "\f1fb";
 }
-.tabler-icon-layout-align-bottom-filled:before {
+.tabler-filled-layout-align-bottom:before {
   content: "\f1fc";
 }
-.tabler-icon-gps-filled:before {
+.tabler-filled-gps:before {
   content: "\f1fd";
 }
-.tabler-icon-dual-screen-filled:before {
+.tabler-filled-dual-screen:before {
   content: "\f1fe";
 }
-.tabler-icon-clock-hour-3-filled:before {
+.tabler-filled-clock-hour-3:before {
   content: "\f1ff";
 }
-.tabler-icon-chart-donut-filled:before {
+.tabler-filled-chart-donut:before {
   content: "\f200";
 }
-.tabler-icon-bow-filled:before {
+.tabler-filled-bow:before {
   content: "\f201";
 }
-.tabler-icon-arrow-big-down-line-filled:before {
+.tabler-filled-arrow-big-down-line:before {
   content: "\f202";
 }
-.tabler-icon-zoom-money-filled:before {
+.tabler-filled-zoom-money:before {
   content: "\f203";
 }
-.tabler-icon-square-rounded-letter-p-filled:before {
+.tabler-filled-square-rounded-letter-p:before {
   content: "\f204";
 }
-.tabler-icon-sort-descending-shapes-filled:before {
+.tabler-filled-sort-descending-shapes:before {
   content: "\f205";
 }
-.tabler-icon-pennant-filled:before {
+.tabler-filled-pennant:before {
   content: "\f206";
 }
-.tabler-icon-layout-2-filled:before {
+.tabler-filled-layout-2:before {
   content: "\f207";
 }
-.tabler-icon-golf-filled:before {
+.tabler-filled-golf:before {
   content: "\f208";
 }
-.tabler-icon-droplets-filled:before {
+.tabler-filled-droplets:before {
   content: "\f209";
 }
-.tabler-icon-clock-hour-2-filled:before {
+.tabler-filled-clock-hour-2:before {
   content: "\f20a";
 }
-.tabler-icon-chart-candle-filled:before {
+.tabler-filled-chart-candle:before {
   content: "\f20b";
 }
-.tabler-icon-bounce-right-filled:before {
+.tabler-filled-bounce-right:before {
   content: "\f20c";
 }
-.tabler-icon-arrow-big-down-filled:before {
+.tabler-filled-arrow-big-down:before {
   content: "\f20d";
 }
-.tabler-icon-zoom-in-area-filled:before {
+.tabler-filled-zoom-in-area:before {
   content: "\f20e";
 }
-.tabler-icon-square-rounded-letter-o-filled:before {
+.tabler-filled-square-rounded-letter-o:before {
   content: "\f20f";
 }
-.tabler-icon-sort-descending-2-filled:before {
+.tabler-filled-sort-descending-2:before {
   content: "\f210";
 }
-.tabler-icon-pencil-filled:before {
+.tabler-filled-pencil:before {
   content: "\f211";
 }
-.tabler-icon-layout-filled:before {
+.tabler-filled-layout:before {
   content: "\f212";
 }
-.tabler-icon-globe-filled:before {
+.tabler-filled-globe:before {
   content: "\f213";
 }
-.tabler-icon-droplet-half-2-filled:before {
+.tabler-filled-droplet-half-2:before {
   content: "\f214";
 }
-.tabler-icon-clock-hour-1-filled:before {
+.tabler-filled-clock-hour-1:before {
   content: "\f215";
 }
-.tabler-icon-chart-bubble-filled:before {
+.tabler-filled-chart-bubble:before {
   content: "\f216";
 }
-.tabler-icon-bounce-left-filled:before {
+.tabler-filled-bounce-left:before {
   content: "\f217";
 }
-.tabler-icon-arrow-badge-up-filled:before {
+.tabler-filled-arrow-badge-up:before {
   content: "\f218";
 }
-.tabler-icon-zoom-in-filled:before {
+.tabler-filled-zoom-in:before {
   content: "\f219";
 }
-.tabler-icon-square-rounded-letter-n-filled:before {
+.tabler-filled-square-rounded-letter-n:before {
   content: "\f21a";
 }
-.tabler-icon-sort-ascending-shapes-filled:before {
+.tabler-filled-sort-ascending-shapes:before {
   content: "\f21b";
 }
-.tabler-icon-paw-filled:before {
+.tabler-filled-paw:before {
   content: "\f21c";
 }
-.tabler-icon-laurel-wreath-3-filled:before {
+.tabler-filled-laurel-wreath-3:before {
   content: "\f21d";
 }
-.tabler-icon-glass-full-filled:before {
+.tabler-filled-glass-full:before {
   content: "\f21e";
 }
-.tabler-icon-droplet-half-filled:before {
+.tabler-filled-droplet-half:before {
   content: "\f21f";
 }
-.tabler-icon-clock-filled:before {
+.tabler-filled-clock:before {
   content: "\f220";
 }
-.tabler-icon-chart-area-line-filled:before {
+.tabler-filled-chart-area-line:before {
   content: "\f221";
 }
-.tabler-icon-bottle-filled:before {
+.tabler-filled-bottle:before {
   content: "\f222";
 }
-.tabler-icon-arrow-badge-right-filled:before {
+.tabler-filled-arrow-badge-right:before {
   content: "\f223";
 }
-.tabler-icon-zoom-exclamation-filled:before {
+.tabler-filled-zoom-exclamation:before {
   content: "\f224";
 }
-.tabler-icon-square-rounded-letter-m-filled:before {
+.tabler-filled-square-rounded-letter-m:before {
   content: "\f225";
 }
-.tabler-icon-sort-ascending-2-filled:before {
+.tabler-filled-sort-ascending-2:before {
   content: "\f226";
 }
-.tabler-icon-parking-circle-filled:before {
+.tabler-filled-parking-circle:before {
   content: "\f227";
 }
-.tabler-icon-laurel-wreath-2-filled:before {
+.tabler-filled-laurel-wreath-2:before {
   content: "\f228";
 }
-.tabler-icon-glass-filled:before {
+.tabler-filled-glass:before {
   content: "\f229";
 }
-.tabler-icon-droplet-filled:before {
+.tabler-filled-droplet:before {
   content: "\f22a";
 }
-.tabler-icon-clipboard-x-filled:before {
+.tabler-filled-clipboard-x:before {
   content: "\f22b";
 }
-.tabler-icon-chart-area-filled:before {
+.tabler-filled-chart-area:before {
   content: "\f22c";
 }
-.tabler-icon-boom-filled:before {
+.tabler-filled-boom:before {
   content: "\f22d";
 }
-.tabler-icon-arrow-badge-left-filled:before {
+.tabler-filled-arrow-badge-left:before {
   content: "\f22e";
 }
-.tabler-icon-zoom-code-filled:before {
+.tabler-filled-zoom-code:before {
   content: "\f22f";
 }
-.tabler-icon-square-rounded-letter-l-filled:before {
+.tabler-filled-square-rounded-letter-l:before {
   content: "\f230";
 }
-.tabler-icon-sitemap-filled:before {
+.tabler-filled-sitemap:before {
   content: "\f231";
 }
-.tabler-icon-panorama-vertical-filled:before {
+.tabler-filled-panorama-vertical:before {
   content: "\f232";
 }
-.tabler-icon-laurel-wreath-1-filled:before {
+.tabler-filled-laurel-wreath-1:before {
   content: "\f233";
 }
-.tabler-icon-gift-card-filled:before {
+.tabler-filled-gift-card:before {
   content: "\f234";
 }
-.tabler-icon-drop-circle-filled:before {
+.tabler-filled-drop-circle:before {
   content: "\f235";
 }
-.tabler-icon-clipboard-typography-filled:before {
+.tabler-filled-clipboard-typography:before {
   content: "\f236";
 }
-.tabler-icon-charging-pile-filled:before {
+.tabler-filled-charging-pile:before {
   content: "\f237";
 }
-.tabler-icon-bookmarks-filled:before {
+.tabler-filled-bookmarks:before {
   content: "\f238";
 }
-.tabler-icon-arrow-badge-down-filled:before {
+.tabler-filled-arrow-badge-down:before {
   content: "\f239";
 }
-.tabler-icon-zoom-check-filled:before {
+.tabler-filled-zoom-check:before {
   content: "\f23a";
 }
-.tabler-icon-square-rounded-letter-k-filled:before {
+.tabler-filled-square-rounded-letter-k:before {
   content: "\f23b";
 }
-.tabler-icon-sign-right-filled:before {
+.tabler-filled-sign-right:before {
   content: "\f23c";
 }
-.tabler-icon-panorama-horizontal-filled:before {
+.tabler-filled-panorama-horizontal:before {
   content: "\f23d";
 }
-.tabler-icon-laurel-wreath-filled:before {
+.tabler-filled-laurel-wreath:before {
   content: "\f23e";
 }
-.tabler-icon-gift-filled:before {
+.tabler-filled-gift:before {
   content: "\f23f";
 }
-.tabler-icon-download-filled:before {
+.tabler-filled-download:before {
   content: "\f240";
 }
-.tabler-icon-clipboard-text-filled:before {
+.tabler-filled-clipboard-text:before {
   content: "\f241";
 }
-.tabler-icon-category-filled:before {
+.tabler-filled-category:before {
   content: "\f242";
 }
-.tabler-icon-bookmark-filled:before {
+.tabler-filled-bookmark:before {
   content: "\f243";
 }
-.tabler-icon-arrow-autofit-width-filled:before {
+.tabler-filled-arrow-autofit-width:before {
   content: "\f244";
 }
-.tabler-icon-zoom-cancel-filled:before {
+.tabler-filled-zoom-cancel:before {
   content: "\f245";
 }
-.tabler-icon-square-rounded-letter-j-filled:before {
+.tabler-filled-square-rounded-letter-j:before {
   content: "\f246";
 }
-.tabler-icon-sign-left-filled:before {
+.tabler-filled-sign-left:before {
   content: "\f247";
 }
-.tabler-icon-palette-filled:before {
+.tabler-filled-palette:before {
   content: "\f248";
 }
-.tabler-icon-lasso-polygon-filled:before {
+.tabler-filled-lasso-polygon:before {
   content: "\f249";
 }
-.tabler-icon-ghost-3-filled:before {
+.tabler-filled-ghost-3:before {
   content: "\f24a";
 }
-.tabler-icon-dots-vertical-filled:before {
+.tabler-filled-dots-vertical:before {
   content: "\f24b";
 }
-.tabler-icon-clipboard-smile-filled:before {
+.tabler-filled-clipboard-smile:before {
   content: "\f24c";
 }
-.tabler-icon-cash-banknote-filled:before {
+.tabler-filled-cash-banknote:before {
   content: "\f24d";
 }
-.tabler-icon-book-filled:before {
+.tabler-filled-book:before {
   content: "\f24e";
 }
-.tabler-icon-arrow-autofit-up-filled:before {
+.tabler-filled-arrow-autofit-up:before {
   content: "\f24f";
 }
-.tabler-icon-zoom-filled:before {
+.tabler-filled-zoom:before {
   content: "\f250";
 }
-.tabler-icon-square-rounded-letter-i-filled:before {
+.tabler-filled-square-rounded-letter-i:before {
   content: "\f251";
 }
-.tabler-icon-shopping-cart-filled:before {
+.tabler-filled-shopping-cart:before {
   content: "\f252";
 }
-.tabler-icon-paint-filled:before {
+.tabler-filled-paint:before {
   content: "\f253";
 }
-.tabler-icon-label-important-filled:before {
+.tabler-filled-label-important:before {
   content: "\f254";
 }
-.tabler-icon-ghost-2-filled:before {
+.tabler-filled-ghost-2:before {
   content: "\f255";
 }
-.tabler-icon-dots-filled:before {
+.tabler-filled-dots:before {
   content: "\f256";
 }
-.tabler-icon-clipboard-plus-filled:before {
+.tabler-filled-clipboard-plus:before {
   content: "\f257";
 }
-.tabler-icon-car-suv-filled:before {
+.tabler-filled-car-suv:before {
   content: "\f258";
 }
-.tabler-icon-bong-filled:before {
+.tabler-filled-bong:before {
   content: "\f259";
 }
-.tabler-icon-arrow-autofit-right-filled:before {
+.tabler-filled-arrow-autofit-right:before {
   content: "\f25a";
 }
-.tabler-icon-zeppelin-filled:before {
+.tabler-filled-zeppelin:before {
   content: "\f25b";
 }
-.tabler-icon-square-rounded-letter-h-filled:before {
+.tabler-filled-square-rounded-letter-h:before {
   content: "\f25c";
 }
-.tabler-icon-shirt-filled:before {
+.tabler-filled-shirt:before {
   content: "\f25d";
 }
-.tabler-icon-pacman-filled:before {
+.tabler-filled-pacman:before {
   content: "\f25e";
 }
-.tabler-icon-label-filled:before {
+.tabler-filled-label:before {
   content: "\f25f";
 }
-.tabler-icon-ghost-filled:before {
+.tabler-filled-ghost:before {
   content: "\f260";
 }
-.tabler-icon-discount-filled:before {
+.tabler-filled-discount:before {
   content: "\f261";
 }
-.tabler-icon-clipboard-list-filled:before {
+.tabler-filled-clipboard-list:before {
   content: "\f262";
 }
-.tabler-icon-carousel-vertical-filled:before {
+.tabler-filled-carousel-vertical:before {
   content: "\f263";
 }
-.tabler-icon-bone-filled:before {
+.tabler-filled-bone:before {
   content: "\f264";
 }
-.tabler-icon-arrow-autofit-left-filled:before {
+.tabler-filled-arrow-autofit-left:before {
   content: "\f265";
 }
-.tabler-icon-yin-yang-filled:before {
+.tabler-filled-yin-yang:before {
   content: "\f266";
 }
-.tabler-icon-square-rounded-letter-g-filled:before {
+.tabler-filled-square-rounded-letter-g:before {
   content: "\f267";
 }
-.tabler-icon-shield-lock-filled:before {
+.tabler-filled-shield-lock:before {
   content: "\f268";
 }
-.tabler-icon-oval-vertical-filled:before {
+.tabler-filled-oval-vertical:before {
   content: "\f269";
 }
-.tabler-icon-keyframes-filled:before {
+.tabler-filled-keyframes:before {
   content: "\f26a";
 }
-.tabler-icon-gauge-filled:before {
+.tabler-filled-gauge:before {
   content: "\f26b";
 }
-.tabler-icon-disc-filled:before {
+.tabler-filled-disc:before {
   content: "\f26c";
 }
-.tabler-icon-clipboard-data-filled:before {
+.tabler-filled-clipboard-data:before {
   content: "\f26d";
 }
-.tabler-icon-carousel-horizontal-filled:before {
+.tabler-filled-carousel-horizontal:before {
   content: "\f26e";
 }
-.tabler-icon-bomb-filled:before {
+.tabler-filled-bomb:before {
   content: "\f26f";
 }
-.tabler-icon-arrow-autofit-height-filled:before {
+.tabler-filled-arrow-autofit-height:before {
   content: "\f270";
 }
-.tabler-icon-xbox-y-filled:before {
+.tabler-filled-xbox-y:before {
   content: "\f271";
 }
-.tabler-icon-square-rounded-letter-f-filled:before {
+.tabler-filled-square-rounded-letter-f:before {
   content: "\f272";
 }
-.tabler-icon-shield-half-filled:before {
+.tabler-filled-shield-half:before {
   content: "\f273";
 }
-.tabler-icon-oval-filled:before {
+.tabler-filled-oval:before {
   content: "\f274";
 }
-.tabler-icon-keyframe-align-vertical-filled:before {
+.tabler-filled-keyframe-align-vertical:before {
   content: "\f275";
 }
-.tabler-icon-gas-station-filled:before {
+.tabler-filled-gas-station:before {
   content: "\f276";
 }
-.tabler-icon-direction-sign-filled:before {
+.tabler-filled-direction-sign:before {
   content: "\f277";
 }
-.tabler-icon-clipboard-check-filled:before {
+.tabler-filled-clipboard-check:before {
   content: "\f278";
 }
-.tabler-icon-car-fan-filled:before {
+.tabler-filled-car-fan:before {
   content: "\f279";
 }
-.tabler-icon-bolt-filled:before {
+.tabler-filled-bolt:before {
   content: "\f27a";
 }
-.tabler-icon-arrow-autofit-down-filled:before {
+.tabler-filled-arrow-autofit-down:before {
   content: "\f27b";
 }
-.tabler-icon-xbox-x-filled:before {
+.tabler-filled-xbox-x:before {
   content: "\f27c";
 }
-.tabler-icon-square-rounded-letter-e-filled:before {
+.tabler-filled-square-rounded-letter-e:before {
   content: "\f27d";
 }
-.tabler-icon-shield-checkered-filled:before {
+.tabler-filled-shield-checkered:before {
   content: "\f27e";
 }
-.tabler-icon-octagon-plus-filled:before {
+.tabler-filled-octagon-plus:before {
   content: "\f27f";
 }
-.tabler-icon-keyframe-align-horizontal-filled:before {
+.tabler-filled-keyframe-align-horizontal:before {
   content: "\f280";
 }
-.tabler-icon-garden-cart-filled:before {
+.tabler-filled-garden-cart:before {
   content: "\f281";
 }
-.tabler-icon-directions-filled:before {
+.tabler-filled-directions:before {
   content: "\f282";
 }
-.tabler-icon-clipboard-filled:before {
+.tabler-filled-clipboard:before {
   content: "\f283";
 }
-.tabler-icon-caret-up-down-filled:before {
+.tabler-filled-caret-up-down:before {
   content: "\f284";
 }
-.tabler-icon-blob-filled:before {
+.tabler-filled-blob:before {
   content: "\f285";
 }
-.tabler-icon-arrow-autofit-content-filled:before {
+.tabler-filled-arrow-autofit-content:before {
   content: "\f286";
 }
-.tabler-icon-xbox-b-filled:before {
+.tabler-filled-xbox-b:before {
   content: "\f287";
 }
-.tabler-icon-square-rounded-letter-d-filled:before {
+.tabler-filled-square-rounded-letter-d:before {
   content: "\f288";
 }
-.tabler-icon-shield-check-filled:before {
+.tabler-filled-shield-check:before {
   content: "\f289";
 }
-.tabler-icon-octagon-minus-filled:before {
+.tabler-filled-octagon-minus:before {
   content: "\f28a";
 }
-.tabler-icon-keyframe-align-center-filled:before {
+.tabler-filled-keyframe-align-center:before {
   content: "\f28b";
 }
-.tabler-icon-function-filled:before {
+.tabler-filled-function:before {
   content: "\f28c";
 }
-.tabler-icon-direction-arrows-filled:before {
+.tabler-filled-direction-arrows:before {
   content: "\f28d";
 }
-.tabler-icon-click-filled:before {
+.tabler-filled-click:before {
   content: "\f28e";
 }
-.tabler-icon-caret-up-filled:before {
+.tabler-filled-caret-up:before {
   content: "\f28f";
 }
-.tabler-icon-blender-filled:before {
+.tabler-filled-blender:before {
   content: "\f290";
 }
-.tabler-icon-archive-filled:before {
+.tabler-filled-archive:before {
   content: "\f291";
 }
-.tabler-icon-xbox-a-filled:before {
+.tabler-filled-xbox-a:before {
   content: "\f292";
 }
-.tabler-icon-square-rounded-letter-c-filled:before {
+.tabler-filled-square-rounded-letter-c:before {
   content: "\f293";
 }
-.tabler-icon-shield-filled:before {
+.tabler-filled-shield:before {
   content: "\f294";
 }
-.tabler-icon-octagon-filled:before {
+.tabler-filled-octagon:before {
   content: "\f295";
 }
-.tabler-icon-keyframe-filled:before {
+.tabler-filled-keyframe:before {
   content: "\f296";
 }
-.tabler-icon-fountain-filled:before {
+.tabler-filled-fountain:before {
   content: "\f297";
 }
-.tabler-icon-dice-6-filled:before {
+.tabler-filled-dice-6:before {
   content: "\f298";
 }
-.tabler-icon-circle-x-filled:before {
+.tabler-filled-circle-x:before {
   content: "\f299";
 }
-.tabler-icon-caret-right-filled:before {
+.tabler-filled-caret-right:before {
   content: "\f29a";
 }
-.tabler-icon-blade-filled:before {
+.tabler-filled-blade:before {
   content: "\f29b";
 }
-.tabler-icon-app-window-filled:before {
+.tabler-filled-app-window:before {
   content: "\f29c";
 }
-.tabler-icon-x-filled:before {
+.tabler-filled-x:before {
   content: "\f29d";
 }
-.tabler-icon-square-rounded-letter-b-filled:before {
+.tabler-filled-square-rounded-letter-b:before {
   content: "\f29e";
 }
-.tabler-icon-settings-filled:before {
+.tabler-filled-settings:before {
   content: "\f29f";
 }
-.tabler-icon-nurse-filled:before {
+.tabler-filled-nurse:before {
   content: "\f2a0";
 }
-.tabler-icon-keyboard-filled:before {
+.tabler-filled-keyboard:before {
   content: "\f2a1";
 }
-.tabler-icon-forbid-2-filled:before {
+.tabler-filled-forbid-2:before {
   content: "\f2a2";
 }
-.tabler-icon-dice-5-filled:before {
+.tabler-filled-dice-5:before {
   content: "\f2a3";
 }
-.tabler-icon-circles-filled:before {
+.tabler-filled-circles:before {
   content: "\f2a4";
 }
-.tabler-icon-caret-left-right-filled:before {
+.tabler-filled-caret-left-right:before {
   content: "\f2a5";
 }
-.tabler-icon-biohazard-filled:before {
+.tabler-filled-biohazard:before {
   content: "\f2a6";
 }
-.tabler-icon-apps-filled:before {
+.tabler-filled-apps:before {
   content: "\f2a7";
 }
-.tabler-icon-writing-sign-filled:before {
+.tabler-filled-writing-sign:before {
   content: "\f2a8";
 }
-.tabler-icon-square-rounded-letter-a-filled:before {
+.tabler-filled-square-rounded-letter-a:before {
   content: "\f2a9";
 }
-.tabler-icon-send-filled:before {
+.tabler-filled-send:before {
   content: "\f2aa";
 }
-.tabler-icon-navigation-filled:before {
+.tabler-filled-navigation:before {
   content: "\f2ab";
 }
-.tabler-icon-key-filled:before {
+.tabler-filled-key:before {
   content: "\f2ac";
 }
-.tabler-icon-forbid-filled:before {
+.tabler-filled-forbid:before {
   content: "\f2ad";
 }
-.tabler-icon-dice-4-filled:before {
+.tabler-filled-dice-4:before {
   content: "\f2ae";
 }
-.tabler-icon-circle-rectangle-filled:before {
+.tabler-filled-circle-rectangle:before {
   content: "\f2af";
 }
-.tabler-icon-caret-left-filled:before {
+.tabler-filled-caret-left:before {
   content: "\f2b0";
 }
-.tabler-icon-binoculars-filled:before {
+.tabler-filled-binoculars:before {
   content: "\f2b1";
 }
-.tabler-icon-apple-filled:before {
+.tabler-filled-apple:before {
   content: "\f2b2";
 }
-.tabler-icon-writing-filled:before {
+.tabler-filled-writing:before {
   content: "\f2b3";
 }
-.tabler-icon-square-rounded-chevron-up-filled:before {
+.tabler-filled-square-rounded-chevron-up:before {
   content: "\f2b4";
 }
-.tabler-icon-seedling-filled:before {
+.tabler-filled-seedling:before {
   content: "\f2b5";
 }
-.tabler-icon-mushroom-filled:before {
+.tabler-filled-mushroom:before {
   content: "\f2b6";
 }
-.tabler-icon-jewish-star-filled:before {
+.tabler-filled-jewish-star:before {
   content: "\f2b7";
 }
-.tabler-icon-folders-filled:before {
+.tabler-filled-folders:before {
   content: "\f2b8";
 }
-.tabler-icon-dice-3-filled:before {
+.tabler-filled-dice-3:before {
   content: "\f2b9";
 }
-.tabler-icon-circle-plus-filled:before {
+.tabler-filled-circle-plus:before {
   content: "\f2ba";
 }
-.tabler-icon-caret-down-filled:before {
+.tabler-filled-caret-down:before {
   content: "\f2bb";
 }
-.tabler-icon-binary-tree-2-filled:before {
+.tabler-filled-binary-tree-2:before {
   content: "\f2bc";
 }
-.tabler-icon-analyze-filled:before {
+.tabler-filled-analyze:before {
   content: "\f2bd";
 }
-.tabler-icon-world-filled:before {
+.tabler-filled-world:before {
   content: "\f2be";
 }
-.tabler-icon-square-rounded-chevrons-up-filled:before {
+.tabler-filled-square-rounded-chevrons-up:before {
   content: "\f2bf";
 }
-.tabler-icon-section-filled:before {
+.tabler-filled-section:before {
   content: "\f2c0";
 }
-.tabler-icon-mug-filled:before {
+.tabler-filled-mug:before {
   content: "\f2c1";
 }
-.tabler-icon-jetpack-filled:before {
+.tabler-filled-jetpack:before {
   content: "\f2c2";
 }
-.tabler-icon-folder-open-filled:before {
+.tabler-filled-folder-open:before {
   content: "\f2c3";
 }
-.tabler-icon-dice-2-filled:before {
+.tabler-filled-dice-2:before {
   content: "\f2c4";
 }
-.tabler-icon-circle-percentage-filled:before {
+.tabler-filled-circle-percentage:before {
   content: "\f2c5";
 }
-.tabler-icon-cards-filled:before {
+.tabler-filled-cards:before {
   content: "\f2c6";
 }
-.tabler-icon-binary-tree-filled:before {
+.tabler-filled-binary-tree:before {
   content: "\f2c7";
 }
-.tabler-icon-align-box-top-right-filled:before {
+.tabler-filled-align-box-top-right:before {
   content: "\f2c8";
 }
-.tabler-icon-woman-filled:before {
+.tabler-filled-woman:before {
   content: "\f2c9";
 }
-.tabler-icon-square-rounded-chevrons-right-filled:before {
+.tabler-filled-square-rounded-chevrons-right:before {
   content: "\f2ca";
 }
-.tabler-icon-search-filled:before {
+.tabler-filled-search:before {
   content: "\f2cb";
 }
-.tabler-icon-mouse-filled:before {
+.tabler-filled-mouse:before {
   content: "\f2cc";
 }
-.tabler-icon-ironing-steam-filled:before {
+.tabler-filled-ironing-steam:before {
   content: "\f2cd";
 }
-.tabler-icon-folder-filled:before {
+.tabler-filled-folder:before {
   content: "\f2ce";
 }
-.tabler-icon-dice-1-filled:before {
+.tabler-filled-dice-1:before {
   content: "\f2cf";
 }
-.tabler-icon-circle-number-9-filled:before {
+.tabler-filled-circle-number-9:before {
   content: "\f2d0";
 }
-.tabler-icon-cardboards-filled:before {
+.tabler-filled-cardboards:before {
   content: "\f2d1";
 }
-.tabler-icon-bike-filled:before {
+.tabler-filled-bike:before {
   content: "\f2d2";
 }
-.tabler-icon-align-box-top-left-filled:before {
+.tabler-filled-align-box-top-left:before {
   content: "\f2d3";
 }
-.tabler-icon-windsock-filled:before {
+.tabler-filled-windsock:before {
   content: "\f2d4";
 }
-.tabler-icon-square-rounded-chevrons-left-filled:before {
+.tabler-filled-square-rounded-chevrons-left:before {
   content: "\f2d5";
 }
-.tabler-icon-scuba-diving-tank-filled:before {
+.tabler-filled-scuba-diving-tank:before {
   content: "\f2d6";
 }
-.tabler-icon-mountain-filled:before {
+.tabler-filled-mountain:before {
   content: "\f2d7";
 }
-.tabler-icon-ironing-3-filled:before {
+.tabler-filled-ironing-3:before {
   content: "\f2d8";
 }
-.tabler-icon-flower-filled:before {
+.tabler-filled-flower:before {
   content: "\f2d9";
 }
-.tabler-icon-dice-filled:before {
+.tabler-filled-dice:before {
   content: "\f2da";
 }
-.tabler-icon-circle-number-8-filled:before {
+.tabler-filled-circle-number-8:before {
   content: "\f2db";
 }
-.tabler-icon-car-crane-filled:before {
+.tabler-filled-car-crane:before {
   content: "\f2dc";
 }
-.tabler-icon-bell-z-filled:before {
+.tabler-filled-bell-z:before {
   content: "\f2dd";
 }
-.tabler-icon-align-box-top-center-filled:before {
+.tabler-filled-align-box-top-center:before {
   content: "\f2de";
 }
-.tabler-icon-windmill-filled:before {
+.tabler-filled-windmill:before {
   content: "\f2df";
 }
-.tabler-icon-square-rounded-chevrons-down-filled:before {
+.tabler-filled-square-rounded-chevrons-down:before {
   content: "\f2e0";
 }
-.tabler-icon-school-filled:before {
+.tabler-filled-school:before {
   content: "\f2e1";
 }
-.tabler-icon-motorbike-filled:before {
+.tabler-filled-motorbike:before {
   content: "\f2e2";
 }
-.tabler-icon-ironing-2-filled:before {
+.tabler-filled-ironing-2:before {
   content: "\f2e3";
 }
-.tabler-icon-flask-2-filled:before {
+.tabler-filled-flask-2:before {
   content: "\f2e4";
 }
-.tabler-icon-diamonds-filled:before {
+.tabler-filled-diamonds:before {
   content: "\f2e5";
 }
-.tabler-icon-circle-number-7-filled:before {
+.tabler-filled-circle-number-7:before {
   content: "\f2e6";
 }
-.tabler-icon-caravan-filled:before {
+.tabler-filled-caravan:before {
   content: "\f2e7";
 }
-.tabler-icon-bell-x-filled:before {
+.tabler-filled-bell-x:before {
   content: "\f2e8";
 }
-.tabler-icon-align-box-right-top-filled:before {
+.tabler-filled-align-box-right-top:before {
   content: "\f2e9";
 }
-.tabler-icon-video-plus-filled:before {
+.tabler-filled-video-plus:before {
   content: "\f2ea";
 }
-.tabler-icon-square-rounded-chevron-right-filled:before {
+.tabler-filled-square-rounded-chevron-right:before {
   content: "\f2eb";
 }
-.tabler-icon-scale-filled:before {
+.tabler-filled-scale:before {
   content: "\f2ec";
 }
-.tabler-icon-moon-filled:before {
+.tabler-filled-moon:before {
   content: "\f2ed";
 }
-.tabler-icon-ironing-1-filled:before {
+.tabler-filled-ironing-1:before {
   content: "\f2ee";
 }
-.tabler-icon-flask-filled:before {
+.tabler-filled-flask:before {
   content: "\f2ef";
 }
-.tabler-icon-diamond-filled:before {
+.tabler-filled-diamond:before {
   content: "\f2f0";
 }
-.tabler-icon-circle-number-6-filled:before {
+.tabler-filled-circle-number-6:before {
   content: "\f2f1";
 }
-.tabler-icon-carambola-filled:before {
+.tabler-filled-carambola:before {
   content: "\f2f2";
 }
-.tabler-icon-bell-ringing-2-filled:before {
+.tabler-filled-bell-ringing-2:before {
   content: "\f2f3";
 }
-.tabler-icon-align-box-right-middle-filled:before {
+.tabler-filled-align-box-right-middle:before {
   content: "\f2f4";
 }
-.tabler-icon-video-minus-filled:before {
+.tabler-filled-video-minus:before {
   content: "\f2f5";
 }
-.tabler-icon-square-rounded-chevron-left-filled:before {
+.tabler-filled-square-rounded-chevron-left:before {
   content: "\f2f6";
 }
-.tabler-icon-satellite-filled:before {
+.tabler-filled-satellite:before {
   content: "\f2f7";
 }
-.tabler-icon-mood-wrrr-filled:before {
+.tabler-filled-mood-wrrr:before {
   content: "\f2f8";
 }
-.tabler-icon-ironing-filled:before {
+.tabler-filled-ironing:before {
   content: "\f2f9";
 }
-.tabler-icon-flare-filled:before {
+.tabler-filled-flare:before {
   content: "\f2fa";
 }
-.tabler-icon-dialpad-filled:before {
+.tabler-filled-dialpad:before {
   content: "\f2fb";
 }
-.tabler-icon-circle-number-5-filled:before {
+.tabler-filled-circle-number-5:before {
   content: "\f2fc";
 }
-.tabler-icon-car-4wd-filled:before {
+.tabler-filled-car-4wd:before {
   content: "\f2fd";
 }
-.tabler-icon-bell-ringing-filled:before {
+.tabler-filled-bell-ringing:before {
   content: "\f2fe";
 }
-.tabler-icon-align-box-right-bottom-filled:before {
+.tabler-filled-align-box-right-bottom:before {
   content: "\f2ff";
 }
-.tabler-icon-video-filled:before {
+.tabler-filled-video:before {
   content: "\f300";
 }
-.tabler-icon-square-rounded-chevron-down-filled:before {
+.tabler-filled-square-rounded-chevron-down:before {
   content: "\f301";
 }
-.tabler-icon-salad-filled:before {
+.tabler-filled-salad:before {
   content: "\f302";
 }
-.tabler-icon-mood-smile-filled:before {
+.tabler-filled-mood-smile:before {
   content: "\f303";
 }
-.tabler-icon-inner-shadow-top-right-filled:before {
+.tabler-filled-inner-shadow-top-right:before {
   content: "\f304";
 }
-.tabler-icon-flame-filled:before {
+.tabler-filled-flame:before {
   content: "\f305";
 }
-.tabler-icon-device-watch-filled:before {
+.tabler-filled-device-watch:before {
   content: "\f306";
 }
-.tabler-icon-circle-number-4-filled:before {
+.tabler-filled-circle-number-4:before {
   content: "\f307";
 }
-.tabler-icon-car-filled:before {
+.tabler-filled-car:before {
   content: "\f308";
 }
-.tabler-icon-bell-plus-filled:before {
+.tabler-filled-bell-plus:before {
   content: "\f309";
 }
-.tabler-icon-align-box-left-top-filled:before {
+.tabler-filled-align-box-left-top:before {
   content: "\f30a";
 }
-.tabler-icon-versions-filled:before {
+.tabler-filled-versions:before {
   content: "\f30b";
 }
-.tabler-icon-square-rounded-check-filled:before {
+.tabler-filled-square-rounded-check:before {
   content: "\f30c";
 }
-.tabler-icon-rosette-discount-check-filled:before {
+.tabler-filled-rosette-discount-check:before {
   content: "\f30d";
 }
-.tabler-icon-mood-sad-filled:before {
+.tabler-filled-mood-sad:before {
   content: "\f30e";
 }
-.tabler-icon-inner-shadow-top-left-filled:before {
+.tabler-filled-inner-shadow-top-left:before {
   content: "\f30f";
 }
-.tabler-icon-flag-3-filled:before {
+.tabler-filled-flag-3:before {
   content: "\f310";
 }
-.tabler-icon-device-vision-pro-filled:before {
+.tabler-filled-device-vision-pro:before {
   content: "\f311";
 }
-.tabler-icon-circle-number-3-filled:before {
+.tabler-filled-circle-number-3:before {
   content: "\f312";
 }
-.tabler-icon-capture-filled:before {
+.tabler-filled-capture:before {
   content: "\f313";
 }
-.tabler-icon-bell-minus-filled:before {
+.tabler-filled-bell-minus:before {
   content: "\f314";
 }
-.tabler-icon-align-box-left-middle-filled:before {
+.tabler-filled-align-box-left-middle:before {
   content: "\f315";
 }
-.tabler-icon-user-filled:before {
+.tabler-filled-user:before {
   content: "\f316";
 }
-.tabler-icon-square-rounded-arrow-up-filled:before {
+.tabler-filled-square-rounded-arrow-up:before {
   content: "\f317";
 }
-.tabler-icon-rosette-discount-filled:before {
+.tabler-filled-rosette-discount:before {
   content: "\f318";
 }
-.tabler-icon-mood-neutral-filled:before {
+.tabler-filled-mood-neutral:before {
   content: "\f319";
 }
-.tabler-icon-inner-shadow-top-filled:before {
+.tabler-filled-inner-shadow-top:before {
   content: "\f31a";
 }
-.tabler-icon-flag-2-filled:before {
+.tabler-filled-flag-2:before {
   content: "\f31b";
 }
-.tabler-icon-device-usb-filled:before {
+.tabler-filled-device-usb:before {
   content: "\f31c";
 }
-.tabler-icon-circle-number-2-filled:before {
+.tabler-filled-circle-number-2:before {
   content: "\f31d";
 }
-.tabler-icon-capsule-horizontal-filled:before {
+.tabler-filled-capsule-horizontal:before {
   content: "\f31e";
 }
-.tabler-icon-bell-filled:before {
+.tabler-filled-bell:before {
   content: "\f31f";
 }
-.tabler-icon-align-box-left-bottom-filled:before {
+.tabler-filled-align-box-left-bottom:before {
   content: "\f320";
 }
-.tabler-icon-umbrella-filled:before {
+.tabler-filled-umbrella:before {
   content: "\f321";
 }
-.tabler-icon-square-rounded-arrow-right-filled:before {
+.tabler-filled-square-rounded-arrow-right:before {
   content: "\f322";
 }
-.tabler-icon-rosette-filled:before {
+.tabler-filled-rosette:before {
   content: "\f323";
 }
-.tabler-icon-mood-kid-filled:before {
+.tabler-filled-mood-kid:before {
   content: "\f324";
 }
-.tabler-icon-inner-shadow-right-filled:before {
+.tabler-filled-inner-shadow-right:before {
   content: "\f325";
 }
-.tabler-icon-flag-filled:before {
+.tabler-filled-flag:before {
   content: "\f326";
 }
-.tabler-icon-device-unknown-filled:before {
+.tabler-filled-device-unknown:before {
   content: "\f327";
 }
-.tabler-icon-circle-number-1-filled:before {
+.tabler-filled-circle-number-1:before {
   content: "\f328";
 }
-.tabler-icon-capsule-filled:before {
+.tabler-filled-capsule:before {
   content: "\f329";
 }
-.tabler-icon-beer-filled:before {
+.tabler-filled-beer:before {
   content: "\f32a";
 }
-.tabler-icon-align-box-center-middle-filled:before {
+.tabler-filled-align-box-center-middle:before {
   content: "\f32b";
 }
-.tabler-icon-ufo-filled:before {
+.tabler-filled-ufo:before {
   content: "\f32c";
 }
-.tabler-icon-square-rounded-arrow-left-filled:before {
+.tabler-filled-square-rounded-arrow-left:before {
   content: "\f32d";
 }
-.tabler-icon-rollercoaster-filled:before {
+.tabler-filled-rollercoaster:before {
   content: "\f32e";
 }
-.tabler-icon-mood-happy-filled:before {
+.tabler-filled-mood-happy:before {
   content: "\f32f";
 }
-.tabler-icon-inner-shadow-left-filled:before {
+.tabler-filled-inner-shadow-left:before {
   content: "\f330";
 }
-.tabler-icon-fish-bone-filled:before {
+.tabler-filled-fish-bone:before {
   content: "\f331";
 }
-.tabler-icon-device-tv-old-filled:before {
+.tabler-filled-device-tv-old:before {
   content: "\f332";
 }
-.tabler-icon-circle-number-0-filled:before {
+.tabler-filled-circle-number-0:before {
   content: "\f333";
 }
-.tabler-icon-cannabis-filled:before {
+.tabler-filled-cannabis:before {
   content: "\f334";
 }
-.tabler-icon-bed-flat-filled:before {
+.tabler-filled-bed-flat:before {
   content: "\f335";
 }
-.tabler-icon-align-box-bottom-right-filled:before {
+.tabler-filled-align-box-bottom-right:before {
   content: "\f336";
 }
-.tabler-icon-truck-filled:before {
+.tabler-filled-truck:before {
   content: "\f337";
 }
-.tabler-icon-square-rounded-arrow-down-filled:before {
+.tabler-filled-square-rounded-arrow-down:before {
   content: "\f338";
 }
-.tabler-icon-report-money-filled:before {
+.tabler-filled-report-money:before {
   content: "\f339";
 }
-.tabler-icon-mood-empty-filled:before {
+.tabler-filled-mood-empty:before {
   content: "\f33a";
 }
-.tabler-icon-inner-shadow-bottom-right-filled:before {
+.tabler-filled-inner-shadow-bottom-right:before {
   content: "\f33b";
 }
-.tabler-icon-filters-filled:before {
+.tabler-filled-filters:before {
   content: "\f33c";
 }
-.tabler-icon-device-tv-filled:before {
+.tabler-filled-device-tv:before {
   content: "\f33d";
 }
-.tabler-icon-circle-letter-z-filled:before {
+.tabler-filled-circle-letter-z:before {
   content: "\f33e";
 }
-.tabler-icon-candle-filled:before {
+.tabler-filled-candle:before {
   content: "\f33f";
 }
-.tabler-icon-bed-filled:before {
+.tabler-filled-bed:before {
   content: "\f340";
 }
-.tabler-icon-align-box-bottom-left-filled:before {
+.tabler-filled-align-box-bottom-left:before {
   content: "\f341";
 }
-.tabler-icon-trophy-filled:before {
+.tabler-filled-trophy:before {
   content: "\f342";
 }
-.tabler-icon-square-rounded-filled:before {
+.tabler-filled-square-rounded:before {
   content: "\f343";
 }
-.tabler-icon-report-analytics-filled:before {
+.tabler-filled-report-analytics:before {
   content: "\f344";
 }
-.tabler-icon-mood-crazy-happy-filled:before {
+.tabler-filled-mood-crazy-happy:before {
   content: "\f345";
 }
-.tabler-icon-inner-shadow-bottom-left-filled:before {
+.tabler-filled-inner-shadow-bottom-left:before {
   content: "\f346";
 }
-.tabler-icon-filter-filled:before {
+.tabler-filled-filter:before {
   content: "\f347";
 }
-.tabler-icon-device-tablet-filled:before {
+.tabler-filled-device-tablet:before {
   content: "\f348";
 }
-.tabler-icon-circle-letter-y-filled:before {
+.tabler-filled-circle-letter-y:before {
   content: "\f349";
 }
-.tabler-icon-campfire-filled:before {
+.tabler-filled-campfire:before {
   content: "\f34a";
 }
-.tabler-icon-battery-vertical-4-filled:before {
+.tabler-filled-battery-vertical-4:before {
   content: "\f34b";
 }
-.tabler-icon-align-box-bottom-center-filled:before {
+.tabler-filled-align-box-bottom-center:before {
   content: "\f34c";
 }
-.tabler-icon-trolley-filled:before {
+.tabler-filled-trolley:before {
   content: "\f34d";
 }
-.tabler-icon-square-rotated-filled:before {
+.tabler-filled-square-rotated:before {
   content: "\f34e";
 }
-.tabler-icon-replace-filled:before {
+.tabler-filled-replace:before {
   content: "\f34f";
 }
-.tabler-icon-mood-confused-filled:before {
+.tabler-filled-mood-confused:before {
   content: "\f350";
 }
-.tabler-icon-inner-shadow-bottom-filled:before {
+.tabler-filled-inner-shadow-bottom:before {
   content: "\f351";
 }
-.tabler-icon-file-x-filled:before {
+.tabler-filled-file-x:before {
   content: "\f352";
 }
-.tabler-icon-device-speaker-filled:before {
+.tabler-filled-device-speaker:before {
   content: "\f353";
 }
-.tabler-icon-circle-letter-x-filled:before {
+.tabler-filled-circle-letter-x:before {
   content: "\f354";
 }
-.tabler-icon-camera-filled:before {
+.tabler-filled-camera:before {
   content: "\f355";
 }
-.tabler-icon-battery-vertical-3-filled:before {
+.tabler-filled-battery-vertical-3:before {
   content: "\f356";
 }
-.tabler-icon-alien-filled:before {
+.tabler-filled-alien:before {
   content: "\f357";
 }
-.tabler-icon-triangle-square-circle-filled:before {
+.tabler-filled-triangle-square-circle:before {
   content: "\f358";
 }
-.tabler-icon-square-number-9-filled:before {
+.tabler-filled-square-number-9:before {
   content: "\f359";
 }
-.tabler-icon-relation-one-to-one-filled:before {
+.tabler-filled-relation-one-to-one:before {
   content: "\f35a";
 }
-.tabler-icon-mood-angry-filled:before {
+.tabler-filled-mood-angry:before {
   content: "\f35b";
 }
-.tabler-icon-info-triangle-filled:before {
+.tabler-filled-info-triangle:before {
   content: "\f35c";
 }
-.tabler-icon-file-vector-filled:before {
+.tabler-filled-file-vector:before {
   content: "\f35d";
 }
-.tabler-icon-device-remote-filled:before {
+.tabler-filled-device-remote:before {
   content: "\f35e";
 }
-.tabler-icon-circle-letter-w-filled:before {
+.tabler-filled-circle-letter-w:before {
   content: "\f35f";
 }
-.tabler-icon-calendar-week-filled:before {
+.tabler-filled-calendar-week:before {
   content: "\f360";
 }
-.tabler-icon-battery-vertical-2-filled:before {
+.tabler-filled-battery-vertical-2:before {
   content: "\f361";
 }
-.tabler-icon-alert-triangle-filled:before {
+.tabler-filled-alert-triangle:before {
   content: "\f362";
 }
-.tabler-icon-triangle-inverted-filled:before {
+.tabler-filled-triangle-inverted:before {
   content: "\f363";
 }
-.tabler-icon-square-number-8-filled:before {
+.tabler-filled-square-number-8:before {
   content: "\f364";
 }
-.tabler-icon-relation-one-to-many-filled:before {
+.tabler-filled-relation-one-to-many:before {
   content: "\f365";
 }
-.tabler-icon-milk-filled:before {
+.tabler-filled-milk:before {
   content: "\f366";
 }
-.tabler-icon-info-square-rounded-filled:before {
+.tabler-filled-info-square-rounded:before {
   content: "\f367";
 }
-.tabler-icon-file-upload-filled:before {
+.tabler-filled-file-upload:before {
   content: "\f368";
 }
-.tabler-icon-device-mobile-filled:before {
+.tabler-filled-device-mobile:before {
   content: "\f369";
 }
-.tabler-icon-circle-letter-v-filled:before {
+.tabler-filled-circle-letter-v:before {
   content: "\f36a";
 }
-.tabler-icon-calendar-month-filled:before {
+.tabler-filled-calendar-month:before {
   content: "\f36b";
 }
-.tabler-icon-battery-vertical-1-filled:before {
+.tabler-filled-battery-vertical-1:before {
   content: "\f36c";
 }
-.tabler-icon-alert-square-rounded-filled:before {
+.tabler-filled-alert-square-rounded:before {
   content: "\f36d";
 }
-.tabler-icon-triangle-filled:before {
+.tabler-filled-triangle:before {
   content: "\f36e";
 }
-.tabler-icon-square-number-7-filled:before {
+.tabler-filled-square-number-7:before {
   content: "\f36f";
 }
-.tabler-icon-relation-many-to-many-filled:before {
+.tabler-filled-relation-many-to-many:before {
   content: "\f370";
 }
-.tabler-icon-military-rank-filled:before {
+.tabler-filled-military-rank:before {
   content: "\f371";
 }
-.tabler-icon-info-square-filled:before {
+.tabler-filled-info-square:before {
   content: "\f372";
 }
-.tabler-icon-file-unknown-filled:before {
+.tabler-filled-file-unknown:before {
   content: "\f373";
 }
-.tabler-icon-device-ipad-filled:before {
+.tabler-filled-device-ipad:before {
   content: "\f374";
 }
-.tabler-icon-circle-letter-u-filled:before {
+.tabler-filled-circle-letter-u:before {
   content: "\f375";
 }
-.tabler-icon-calendar-event-filled:before {
+.tabler-filled-calendar-event:before {
   content: "\f376";
 }
-.tabler-icon-battery-vertical-filled:before {
+.tabler-filled-battery-vertical:before {
   content: "\f377";
 }
-.tabler-icon-alert-square-filled:before {
+.tabler-filled-alert-square:before {
   content: "\f378";
 }
-.tabler-icon-trash-x-filled:before {
+.tabler-filled-trash-x:before {
   content: "\f379";
 }
-.tabler-icon-square-number-6-filled:before {
+.tabler-filled-square-number-6:before {
   content: "\f37a";
 }
-.tabler-icon-registered-filled:before {
+.tabler-filled-registered:before {
   content: "\f37b";
 }
-.tabler-icon-microwave-filled:before {
+.tabler-filled-microwave:before {
   content: "\f37c";
 }
-.tabler-icon-info-octagon-filled:before {
+.tabler-filled-info-octagon:before {
   content: "\f37d";
 }
-.tabler-icon-file-typography-filled:before {
+.tabler-filled-file-typography:before {
   content: "\f37e";
 }
-.tabler-icon-device-imac-filled:before {
+.tabler-filled-device-imac:before {
   content: "\f37f";
 }
-.tabler-icon-circle-letter-t-filled:before {
+.tabler-filled-circle-letter-t:before {
   content: "\f380";
 }
-.tabler-icon-calendar-filled:before {
+.tabler-filled-calendar:before {
   content: "\f381";
 }
-.tabler-icon-battery-automotive-filled:before {
+.tabler-filled-battery-automotive:before {
   content: "\f382";
 }
-.tabler-icon-alert-octagon-filled:before {
+.tabler-filled-alert-octagon:before {
   content: "\f383";
 }
-.tabler-icon-trash-filled:before {
+.tabler-filled-trash:before {
   content: "\f384";
 }
-.tabler-icon-square-number-5-filled:before {
+.tabler-filled-square-number-5:before {
   content: "\f385";
 }
-.tabler-icon-rectangle-vertical-filled:before {
+.tabler-filled-rectangle-vertical:before {
   content: "\f386";
 }
-.tabler-icon-microscope-filled:before {
+.tabler-filled-microscope:before {
   content: "\f387";
 }
-.tabler-icon-info-hexagon-filled:before {
+.tabler-filled-info-hexagon:before {
   content: "\f388";
 }
-.tabler-icon-file-time-filled:before {
+.tabler-filled-file-time:before {
   content: "\f389";
 }
-.tabler-icon-device-heart-monitor-filled:before {
+.tabler-filled-device-heart-monitor:before {
   content: "\f38a";
 }
-.tabler-icon-circle-letter-s-filled:before {
+.tabler-filled-circle-letter-s:before {
   content: "\f38b";
 }
-.tabler-icon-calculator-filled:before {
+.tabler-filled-calculator:before {
   content: "\f38c";
 }
-.tabler-icon-battery-4-filled:before {
+.tabler-filled-battery-4:before {
   content: "\f38d";
 }
-.tabler-icon-alert-hexagon-filled:before {
+.tabler-filled-alert-hexagon:before {
   content: "\f38e";
 }
-.tabler-icon-transition-top-filled:before {
+.tabler-filled-transition-top:before {
   content: "\f38f";
 }
-.tabler-icon-square-number-4-filled:before {
+.tabler-filled-square-number-4:before {
   content: "\f390";
 }
-.tabler-icon-rectangle-filled:before {
+.tabler-filled-rectangle:before {
   content: "\f391";
 }
-.tabler-icon-microphone-filled:before {
+.tabler-filled-microphone:before {
   content: "\f392";
 }
-.tabler-icon-info-circle-filled:before {
+.tabler-filled-info-circle:before {
   content: "\f393";
 }
-.tabler-icon-file-text-filled:before {
+.tabler-filled-file-text:before {
   content: "\f394";
 }
-.tabler-icon-device-gamepad-3-filled:before {
+.tabler-filled-device-gamepad-3:before {
   content: "\f395";
 }
-.tabler-icon-circle-letter-r-filled:before {
+.tabler-filled-circle-letter-r:before {
   content: "\f396";
 }
-.tabler-icon-cactus-filled:before {
+.tabler-filled-cactus:before {
   content: "\f397";
 }
-.tabler-icon-battery-3-filled:before {
+.tabler-filled-battery-3:before {
   content: "\f398";
 }
-.tabler-icon-alert-circle-filled:before {
+.tabler-filled-alert-circle:before {
   content: "\f399";
 }
-.tabler-icon-transition-right-filled:before {
+.tabler-filled-transition-right:before {
   content: "\f39a";
 }
-.tabler-icon-square-number-3-filled:before {
+.tabler-filled-square-number-3:before {
   content: "\f39b";
 }
-.tabler-icon-receipt-yuan-filled:before {
+.tabler-filled-receipt-yuan:before {
   content: "\f39c";
 }
-.tabler-icon-mickey-filled:before {
+.tabler-filled-mickey:before {
   content: "\f39d";
 }
-.tabler-icon-id-filled:before {
+.tabler-filled-id:before {
   content: "\f39e";
 }
-.tabler-icon-file-star-filled:before {
+.tabler-filled-file-star:before {
   content: "\f39f";
 }
-.tabler-icon-device-gamepad-2-filled:before {
+.tabler-filled-device-gamepad-2:before {
   content: "\f3a0";
 }
-.tabler-icon-circle-letter-q-filled:before {
+.tabler-filled-circle-letter-q:before {
   content: "\f3a1";
 }
-.tabler-icon-butterfly-filled:before {
+.tabler-filled-butterfly:before {
   content: "\f3a2";
 }
-.tabler-icon-battery-2-filled:before {
+.tabler-filled-battery-2:before {
   content: "\f3a3";
 }
-.tabler-icon-alarm-snooze-filled:before {
+.tabler-filled-alarm-snooze:before {
   content: "\f3a4";
 }
-.tabler-icon-transition-left-filled:before {
+.tabler-filled-transition-left:before {
   content: "\f3a5";
 }
-.tabler-icon-square-number-2-filled:before {
+.tabler-filled-square-number-2:before {
   content: "\f3a6";
 }
-.tabler-icon-receipt-yen-filled:before {
+.tabler-filled-receipt-yen:before {
   content: "\f3a7";
 }
-.tabler-icon-michelin-star-filled:before {
+.tabler-filled-michelin-star:before {
   content: "\f3a8";
 }
-.tabler-icon-icons-filled:before {
+.tabler-filled-icons:before {
   content: "\f3a9";
 }
-.tabler-icon-file-smile-filled:before {
+.tabler-filled-file-smile:before {
   content: "\f3aa";
 }
-.tabler-icon-device-gamepad-filled:before {
+.tabler-filled-device-gamepad:before {
   content: "\f3ab";
 }
-.tabler-icon-circle-letter-p-filled:before {
+.tabler-filled-circle-letter-p:before {
   content: "\f3ac";
 }
-.tabler-icon-bus-filled:before {
+.tabler-filled-bus:before {
   content: "\f3ad";
 }
-.tabler-icon-battery-1-filled:before {
+.tabler-filled-battery-1:before {
   content: "\f3ae";
 }
-.tabler-icon-alarm-plus-filled:before {
+.tabler-filled-alarm-plus:before {
   content: "\f3af";
 }
-.tabler-icon-transition-bottom-filled:before {
+.tabler-filled-transition-bottom:before {
   content: "\f3b0";
 }
-.tabler-icon-square-number-1-filled:before {
+.tabler-filled-square-number-1:before {
   content: "\f3b1";
 }
-.tabler-icon-receipt-rupee-filled:before {
+.tabler-filled-receipt-rupee:before {
   content: "\f3b2";
 }
-.tabler-icon-meteor-filled:before {
+.tabler-filled-meteor:before {
   content: "\f3b3";
 }
-.tabler-icon-hourglass-filled:before {
+.tabler-filled-hourglass:before {
   content: "\f3b4";
 }
-.tabler-icon-file-signal-filled:before {
+.tabler-filled-file-signal:before {
   content: "\f3b5";
 }
-.tabler-icon-device-floppy-filled:before {
+.tabler-filled-device-floppy:before {
   content: "\f3b6";
 }
-.tabler-icon-circle-letter-o-filled:before {
+.tabler-filled-circle-letter-o:before {
   content: "\f3b7";
 }
-.tabler-icon-bulb-filled:before {
+.tabler-filled-bulb:before {
   content: "\f3b8";
 }
-.tabler-icon-battery-filled:before {
+.tabler-filled-battery:before {
   content: "\f3b9";
 }
-.tabler-icon-alarm-minus-filled:before {
+.tabler-filled-alarm-minus:before {
   content: "\f3ba";
 }
-.tabler-icon-transform-filled:before {
+.tabler-filled-transform:before {
   content: "\f3bb";
 }
-.tabler-icon-square-number-0-filled:before {
+.tabler-filled-square-number-0:before {
   content: "\f3bc";
 }
-.tabler-icon-receipt-pound-filled:before {
+.tabler-filled-receipt-pound:before {
   content: "\f3bd";
 }
-.tabler-icon-messages-filled:before {
+.tabler-filled-messages:before {
   content: "\f3be";
 }
-.tabler-icon-hospital-circle-filled:before {
+.tabler-filled-hospital-circle:before {
   content: "\f3bf";
 }
-.tabler-icon-file-settings-filled:before {
+.tabler-filled-file-settings:before {
   content: "\f3c0";
 }
-.tabler-icon-device-desktop-filled:before {
+.tabler-filled-device-desktop:before {
   content: "\f3c1";
 }
-.tabler-icon-circle-letter-n-filled:before {
+.tabler-filled-circle-letter-n:before {
   content: "\f3c2";
 }
-.tabler-icon-building-broadcast-tower-filled:before {
+.tabler-filled-building-broadcast-tower:before {
   content: "\f3c3";
 }
-.tabler-icon-bath-filled:before {
+.tabler-filled-bath:before {
   content: "\f3c4";
 }
-.tabler-icon-alarm-filled:before {
+.tabler-filled-alarm:before {
   content: "\f3c5";
 }
-.tabler-icon-train-filled:before {
+.tabler-filled-train:before {
   content: "\f3c6";
 }
-.tabler-icon-square-minus-filled:before {
+.tabler-filled-square-minus:before {
   content: "\f3c7";
 }
-.tabler-icon-receipt-euro-filled:before {
+.tabler-filled-receipt-euro:before {
   content: "\f3c8";
 }
-.tabler-icon-message-report-filled:before {
+.tabler-filled-message-report:before {
   content: "\f3c9";
 }
-.tabler-icon-home-2-filled:before {
+.tabler-filled-home-2:before {
   content: "\f3ca";
 }
-.tabler-icon-file-scissors-filled:before {
+.tabler-filled-file-scissors:before {
   content: "\f3cb";
 }
-.tabler-icon-device-cctv-filled:before {
+.tabler-filled-device-cctv:before {
   content: "\f3cc";
 }
-.tabler-icon-circle-letter-m-filled:before {
+.tabler-filled-circle-letter-m:before {
   content: "\f3cd";
 }
-.tabler-icon-building-bridge-2-filled:before {
+.tabler-filled-building-bridge-2:before {
   content: "\f3ce";
 }
-.tabler-icon-basket-filled:before {
+.tabler-filled-basket:before {
   content: "\f3cf";
 }
-.tabler-icon-air-balloon-filled:before {
+.tabler-filled-air-balloon:before {
   content: "\f3d0";
 }
-.tabler-icon-tools-kitchen-2-filled:before {
+.tabler-filled-tools-kitchen-2:before {
   content: "\f3d1";
 }
-.tabler-icon-square-letter-z-filled:before {
+.tabler-filled-square-letter-z:before {
   content: "\f3d2";
 }
-.tabler-icon-receipt-dollar-filled:before {
+.tabler-filled-receipt-dollar:before {
   content: "\f3d3";
 }
-.tabler-icon-message-circle-filled:before {
+.tabler-filled-message-circle:before {
   content: "\f3d4";
 }
-.tabler-icon-home-filled:before {
+.tabler-filled-home:before {
   content: "\f3d5";
 }
-.tabler-icon-file-sad-filled:before {
+.tabler-filled-file-sad:before {
   content: "\f3d6";
 }
-.tabler-icon-database-filled:before {
+.tabler-filled-database:before {
   content: "\f3d7";
 }
-.tabler-icon-circle-letter-l-filled:before {
+.tabler-filled-circle-letter-l:before {
   content: "\f3d8";
 }
-.tabler-icon-bug-filled:before {
+.tabler-filled-bug:before {
   content: "\f3d9";
 }
-.tabler-icon-barrier-block-filled:before {
+.tabler-filled-barrier-block:before {
   content: "\f3da";
 }
-.tabler-icon-affiliate-filled:before {
+.tabler-filled-affiliate:before {
   content: "\f3db";
 }
-.tabler-icon-toggle-right-filled:before {
+.tabler-filled-toggle-right:before {
   content: "\f3dc";
 }
-.tabler-icon-square-letter-y-filled:before {
+.tabler-filled-square-letter-y:before {
   content: "\f3dd";
 }
-.tabler-icon-receipt-filled:before {
+.tabler-filled-receipt:before {
   content: "\f3de";
 }
-.tabler-icon-message-chatbot-filled:before {
+.tabler-filled-message-chatbot:before {
   content: "\f3df";
 }
-.tabler-icon-hexagon-plus-filled:before {
+.tabler-filled-hexagon-plus:before {
   content: "\f3e0";
 }
-.tabler-icon-files-filled:before {
+.tabler-filled-files:before {
   content: "\f3e1";
 }
-.tabler-icon-dashboard-filled:before {
+.tabler-filled-dashboard:before {
   content: "\f3e2";
 }
-.tabler-icon-circle-letter-k-filled:before {
+.tabler-filled-circle-letter-k:before {
   content: "\f3e3";
 }
-.tabler-icon-bubble-text-filled:before {
+.tabler-filled-bubble-text:before {
   content: "\f3e4";
 }
-.tabler-icon-barbell-filled:before {
+.tabler-filled-barbell:before {
   content: "\f3e5";
 }
-.tabler-icon-aerial-lift-filled:before {
+.tabler-filled-aerial-lift:before {
   content: "\f3e6";
 }
-.tabler-icon-toggle-left-filled:before {
+.tabler-filled-toggle-left:before {
   content: "\f3e7";
 }
-.tabler-icon-square-letter-x-filled:before {
+.tabler-filled-square-letter-x:before {
   content: "\f3e8";
 }
-.tabler-icon-radioactive-filled:before {
+.tabler-filled-radioactive:before {
   content: "\f3e9";
 }
-.tabler-icon-message-2-filled:before {
+.tabler-filled-message-2:before {
   content: "\f3ea";
 }
-.tabler-icon-hexagon-number-9-filled:before {
+.tabler-filled-hexagon-number-9:before {
   content: "\f3eb";
 }
-.tabler-icon-file-rss-filled:before {
+.tabler-filled-file-rss:before {
   content: "\f3ec";
 }
-.tabler-icon-current-location-filled:before {
+.tabler-filled-current-location:before {
   content: "\f3ed";
 }
-.tabler-icon-circle-letter-j-filled:before {
+.tabler-filled-circle-letter-j:before {
   content: "\f3ee";
 }
-.tabler-icon-bubble-filled:before {
+.tabler-filled-bubble:before {
   content: "\f3ef";
 }
-.tabler-icon-bandage-filled:before {
+.tabler-filled-bandage:before {
   content: "\f3f0";
 }
-.tabler-icon-adjustments-horizontal-filled:before {
+.tabler-filled-adjustments-horizontal:before {
   content: "\f3f1";
 }
-.tabler-icon-timeline-event-filled:before {
+.tabler-filled-timeline-event:before {
   content: "\f3f2";
 }
-.tabler-icon-square-letter-w-filled:before {
+.tabler-filled-square-letter-w:before {
   content: "\f3f3";
 }
-.tabler-icon-radar-filled:before {
+.tabler-filled-radar:before {
   content: "\f3f4";
 }
-.tabler-icon-message-filled:before {
+.tabler-filled-message:before {
   content: "\f3f5";
 }
-.tabler-icon-hexagon-number-8-filled:before {
+.tabler-filled-hexagon-number-8:before {
   content: "\f3f6";
 }
-.tabler-icon-file-power-filled:before {
+.tabler-filled-file-power:before {
   content: "\f3f7";
 }
-.tabler-icon-crown-filled:before {
+.tabler-filled-crown:before {
   content: "\f3f8";
 }
-.tabler-icon-circle-letter-i-filled:before {
+.tabler-filled-circle-letter-i:before {
   content: "\f3f9";
 }
-.tabler-icon-brightness-up-filled:before {
+.tabler-filled-brightness-up:before {
   content: "\f3fa";
 }
-.tabler-icon-ballpen-filled:before {
+.tabler-filled-ballpen:before {
   content: "\f3fb";
 }
-.tabler-icon-adjustments-filled:before {
+.tabler-filled-adjustments:before {
   content: "\f3fc";
 }
-.tabler-icon-tilt-shift-filled:before {
+.tabler-filled-tilt-shift:before {
   content: "\f3fd";
 }
-.tabler-icon-square-letter-v-filled:before {
+.tabler-filled-square-letter-v:before {
   content: "\f3fe";
 }
-.tabler-icon-quote-filled:before {
+.tabler-filled-quote:before {
   content: "\f3ff";
 }
-.tabler-icon-menu-2-filled:before {
+.tabler-filled-menu-2:before {
   content: "\f400";
 }
-.tabler-icon-hexagon-number-7-filled:before {
+.tabler-filled-hexagon-number-7:before {
   content: "\f401";
 }
-.tabler-icon-file-phone-filled:before {
+.tabler-filled-file-phone:before {
   content: "\f402";
 }
-.tabler-icon-cross-filled:before {
+.tabler-filled-cross:before {
   content: "\f403";
 }
-.tabler-icon-circle-letter-h-filled:before {
+.tabler-filled-circle-letter-h:before {
   content: "\f404";
 }
-.tabler-icon-brightness-down-filled:before {
+.tabler-filled-brightness-down:before {
   content: "\f405";
 }
-.tabler-icon-balloon-filled:before {
+.tabler-filled-balloon:before {
   content: "\f406";
 }
-.tabler-icon-ad-circle-filled:before {
+.tabler-filled-ad-circle:before {
   content: "\f407";
 }
-.tabler-icon-ticket-filled:before {
+.tabler-filled-ticket:before {
   content: "\f408";
 }
-.tabler-icon-square-letter-u-filled:before {
+.tabler-filled-square-letter-u:before {
   content: "\f409";
 }
-.tabler-icon-puzzle-filled:before {
+.tabler-filled-puzzle:before {
   content: "\f40a";
 }
-.tabler-icon-melon-filled:before {
+.tabler-filled-melon:before {
   content: "\f40b";
 }
-.tabler-icon-hexagon-number-6-filled:before {
+.tabler-filled-hexagon-number-6:before {
   content: "\f40c";
 }
-.tabler-icon-file-percent-filled:before {
+.tabler-filled-file-percent:before {
   content: "\f40d";
 }
-.tabler-icon-crop-portrait-filled:before {
+.tabler-filled-crop-portrait:before {
   content: "\f40e";
 }
-.tabler-icon-circle-letter-g-filled:before {
+.tabler-filled-circle-letter-g:before {
   content: "\f40f";
 }
-.tabler-icon-brightness-auto-filled:before {
+.tabler-filled-brightness-auto:before {
   content: "\f410";
 }
-.tabler-icon-ball-bowling-filled:before {
+.tabler-filled-ball-bowling:before {
   content: "\f411";
 }
-.tabler-icon-ad-filled:before {
+.tabler-filled-ad:before {
   content: "\f412";
 }
-.tabler-icon-thumb-up-filled:before {
+.tabler-filled-thumb-up:before {
   content: "\f413";
 }
-.tabler-icon-square-letter-t-filled:before {
+.tabler-filled-square-letter-t:before {
   content: "\f414";
 }
-.tabler-icon-presentation-analytics-filled:before {
+.tabler-filled-presentation-analytics:before {
   content: "\f415";
 }
-.tabler-icon-meeple-filled:before {
+.tabler-filled-meeple:before {
   content: "\f416";
 }
-.tabler-icon-hexagon-number-5-filled:before {
+.tabler-filled-hexagon-number-5:before {
   content: "\f417";
 }
-.tabler-icon-file-pencil-filled:before {
+.tabler-filled-file-pencil:before {
   content: "\f418";
 }
-.tabler-icon-crop-landscape-filled:before {
+.tabler-filled-crop-landscape:before {
   content: "\f419";
 }
-.tabler-icon-circle-letter-f-filled:before {
+.tabler-filled-circle-letter-f:before {
   content: "\f41a";
 }
-.tabler-icon-brightness-filled:before {
+.tabler-filled-brightness:before {
   content: "\f41b";
 }
-.tabler-icon-badge-wc-filled:before {
+.tabler-filled-badge-wc:before {
   content: "\f41c";
 }
-.tabler-icon-accessible-filled:before {
+.tabler-filled-accessible:before {
   content: "\f41d";
 }
