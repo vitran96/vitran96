@@ -158,21 +158,20 @@ button.is-focused,
   box-shadow: 0 0 0 var(--btn-focus-shadow-size) var(--color-night);
 }
 
-a {
+a,
+a:visited {
   color: var(--color-sky);
 }
 
-a:hover {
+a:hover,
+a.is-hovered {
   color: var(--color-pale-gold);
 }
 
-a:focus-visible {
+a:focus-visible,
+a.is-focused {
   outline: var(--btn-focus-outline-size) solid var(--color-white);
   outline-offset: var(--btn-focus-outline-offset);
-}
-
-a:visited {
-  color: var(--color-sky);
 }
 
 .nav {
