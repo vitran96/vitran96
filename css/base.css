@@ -439,3 +439,32 @@ div.startfield__underline {
   border-top: 2px solid var(--color-gold);
   margin-top: 1rem;
 }
+
+footer {
+  margin-top: 4rem;
+}
+
+.text-xs {
+  font-size: var(--font-size-xs);
+  line-height: var(--font-line-height-xs);
+}
+
+.text-sm {
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-sm);
+}
+
+.text-base {
+  font-size: var(--font-size-base);
+  line-height: var(--font-line-height-base);
+}
+
+.text-lg {
+  font-size: var(--font-size-lg);
+  line-height: var(--font-line-height-lg);
+}
+
+.text-2xl {
+  font-size: var(--font-size-2xl);
+  line-height: var(--font-line-height-2xl);
+}

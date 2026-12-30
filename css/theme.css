@@ -32,6 +32,16 @@
   --btn-focus-shadow-size: 0.5rem;
 
   /* text size & line height */
+  --font-size-xs: 0.75rem;
+  --font-line-height-xs: 1rem;
+  --font-size-sm: 0.875rem;
+  --font-line-height-sm: 1.25rem;
+  --font-size-base: 1rem;
+  --font-line-height-base: 1.5rem;
+  --font-size-lg: 1.125rem;
+  --font-line-height-lg: 1.75rem;
+  --font-size-2xl: 1.5rem;
+  --font-line-height-2xl: 2rem;
 
   /* weight */
   ---weight-thin: 100;
